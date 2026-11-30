@@ -1,6 +1,6 @@
 // Calendario económico QuijoteFinanzas · fuentes oficiales verificadas
 // Horas: hora de Madrid (CET, invierno). Revisar DST en la revisión de primavera.
-window.QF_CAL_META = { reviewed: '27 nov 2026', nextReview: 'semana del 28 dic 2026' };
+window.QF_CAL_META = { reviewed: '30 nov 2026', nextReview: 'semana del 28 dic 2026' };
 window.QF_CAL = [
   // ── Noviembre 2026 ─────────────────────────────────────────────
   { date: '2026-11-02', time: '16:00', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM manufacturero (octubre)', what: 'Fuente: ISM.', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/', result: '55,5 puntos (54,5 en septiembre): 10 meses seguidos en expansión.' },
@@ -33,7 +33,10 @@ window.QF_CAL = [
   // ── Enero 2027 ─────────────────────────────────────────────────
   { date: '2027-01-04', time: '16:00', timeNote: '1.er día hábil', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM manufacturero (diciembre)', what: 'Fecha según la regla oficial del ISM (primer día hábil del mes).', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/' },
   { date: '2027-01-06', time: '16:00', timeNote: '3.er día hábil', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM servicios (diciembre)', what: 'Fecha según la regla oficial del ISM (tercer día hábil del mes).', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/' },
+  { date: '2027-01-06', time: '—', zone: 'ZE', cat: 'Inflación', title: 'IPC adelantado de la zona euro (diciembre)', what: 'Primera lectura de la inflación del euro. Fuente: Eurostat.', url: 'https://ec.europa.eu/eurostat/news/release-calendar' },
+  { date: '2027-01-07', time: '—', zone: 'ZE', cat: 'Empleo', title: 'Tasa de paro de la zona euro (noviembre)', what: 'Fuente: Eurostat.', url: 'https://ec.europa.eu/eurostat/news/release-calendar' },
   { date: '2027-01-08', time: '14:30', zone: 'EE. UU.', cat: 'Empleo', title: 'Nóminas no agrícolas y tasa de paro (diciembre)', what: 'Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/empsit.htm' },
   { date: '2027-01-13', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'IPC de EE. UU. (diciembre)', what: 'Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/cpi.htm' },
+  { date: '2027-01-19', time: '—', zone: 'ZE', cat: 'Inflación', title: 'IPC de la zona euro, dato final (diciembre)', what: 'Fuente: Eurostat.', url: 'https://ec.europa.eu/eurostat/news/release-calendar' },
   { date: '2027-01-27', time: '20:00', timeNote: 'hora habitual', zone: 'EE. UU.', cat: 'Tipos', title: 'Fed: decisión de tipos y rueda de prensa', what: 'Reunión del FOMC del 26-27 ene. Fuente: Reserva Federal.', url: 'https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm' }
 ];
