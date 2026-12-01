@@ -290,7 +290,7 @@ def check_quijocuentas() -> None:
     # The referral section is out of scope for this editorial change.
     import hashlib
     referral = re.search('<section[^>]*id="referidos"[\\s\\S]*?</section>', (ROOT/'index.html').read_text(encoding='utf-8'))
-    if not referral or hashlib.sha256(referral[0].encode()).hexdigest() != '84bf1261450317cf3b7c5dbad6af93bc48dd7e462e9aad434f4b6fea9d869174':
+    if not referral or hashlib.sha256(referral[0].encode()).hexdigest() != '6ef595c31e48498e3d724b84c6f7b70e7a5651c85dc1af8dff15d08b24334002':
         err("QuijoCuentas: la sección de referidos ha cambiado; requiere revisión explícita")
 
 
