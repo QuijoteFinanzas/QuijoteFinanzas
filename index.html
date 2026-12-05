@@ -1650,7 +1650,7 @@ html[data-theme="dark"] #calculadoras .calc-seo-link{color:#9fb2c4}
 html[data-theme="dark"] #calculadoras .calc-seo-link:hover{color:#d7b457}
 @media(max-width:520px){#calculadoras .calc-seo-link{font-size:11px;padding-left:1px;padding-right:1px}}
 </style>
-<script defer src="/assets/quijocuentas-data.js?v=20261201revision2"></script>
+<script defer src="/assets/quijocuentas-data.js?v=20261205revision1"></script>
 <style>
 /* Accesibilidad (tanda 1): contraste AA en tema claro, foco visible, enlace de salto y movimiento reducido */
 :root{--focus-ring:#8b6a15}
@@ -3963,7 +3963,7 @@ document.addEventListener('DOMContentLoaded', function(){
       }else{
         principal='<div class="cuenta-tae">'+(c.tae!=null?Number(c.tae).toFixed(2).replace('.',',')+'<span>% TAE</span>':'—')+'</div>';
       }
-      var rankLabel=cuentasTab==='con'?(c.rank+'º en selección editorial') : esNomina?(c.rank+'º por potencial anunciado'):(c.rank+'º por rentabilidad mostrada');
+      var rankLabel=cuentasTab==='con'?(c.rank+'º en selección editorial') : esNomina?(c.rank+'º por potencial anunciado'):(esDeposito?(c.rank+'º en orden editorial'):(c.rank+'º por rentabilidad mostrada'));
       var actions='';
       if(c.url) actions+='<a class="cuenta-source" data-qc-source="1"'+(esPromo?' data-promo-id="'+qcEsc(c.promoId||'')+'"':'')+' href="'+qcEsc(c.url)+'" target="_blank" rel="noopener noreferrer">Fuente oficial ↗</a>';
       if(c.referral) actions+='<a class="cuenta-ref" data-qc-referral="1" href="'+qcEsc(c.referral)+'" target="_blank" rel="nofollow sponsored noopener noreferrer" title="'+qcEsc(c.referralNote||'Enlace de referido')+'">Invitación identificada ↗</a>';
