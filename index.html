@@ -2146,10 +2146,37 @@ html[data-theme="dark"] .home-v3-shot{border-color:#314155;background:#111e2d}
 html[data-theme="dark"] .home-v3-shotbar,html[data-theme="dark"] .home-v3-shot-caption{background:#142131;border-color:#314155;color:#a9bbcc}
 html[data-theme="dark"] .home-v3-value,html[data-theme="dark"] .home-v3-path,html[data-theme="dark"] .home-v3-about,html[data-theme="dark"] .home-v3-principle,html[data-theme="dark"] .home-v3-sectionhead,html[data-theme="dark"] .home-v3-connect,html[data-theme="dark"] .home-v3-contact-list,html[data-theme="dark"] .home-v3-contact-list a,html[data-theme="dark"] .home-v3-pathlinks,html[data-theme="dark"] .home-v3-link{border-color:#2a3a4e}
 html[data-theme="dark"] .home-v3-link,html[data-theme="dark"] .home-v3-principle strong,html[data-theme="dark"] .home-v3-value strong,html[data-theme="dark"] .home-v3-contact-list a{color:#e5edf5}
+html body .home-v3-hero .home-v3-value strong,html[data-theme="dark"] .home-v3-hero .home-v3-value strong{color:#f3f6fa}html body .home-v3-hero .home-v3-value span{color:#9fb1c4}html body .home-v3-hero .home-v3-value,html body .home-v3-hero .home-v3-value>div{border-color:rgba(255,255,255,.18)}
 html[data-theme="dark"] .home-v3-connect{background:#111e2d}
 html[data-theme="dark"] .home-v3-contact{border-color:#2a3a4e}
 html[data-theme="dark"] .home-v3-link span:last-child,html[data-theme="dark"] .home-v3-contact-list a>span:last-child,html[data-theme="dark"] .home-v3-contact-list a>svg.c-net{color:#c9a84c}
 html[data-theme="dark"] .home-v3-newsletter button{background:#c9a84c;border-color:#c9a84c;color:#0f2035}
+/* PROPUESTA: hero cinematografico editorial (solo hero, sin tocar datos) */
+.home-v3-hero{position:relative;background:radial-gradient(900px 520px at 78% 38%,rgba(201,168,76,.20),transparent 62%),radial-gradient(700px 500px at 8% 0%,rgba(60,95,150,.35),transparent 60%),linear-gradient(180deg,#0a1626 0%,#0f2035 100%)!important;border-bottom:0!important;padding:104px 32px 84px!important;color:#fff}
+.home-v3-hero-inner{max-width:1280px!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:40px!important}
+.home-v3-title{font-size:clamp(56px,6.9vw,104px)!important;line-height:.88!important;letter-spacing:-.055em!important;color:#fff!important;max-width:none!important}
+.home-v3-title em{color:#c9a84c!important;font-style:italic}
+.home-v3-title span{display:block}
+.home-v3-eyebrow{color:#c9a84c!important}
+.home-v3-brandnote,.home-v3-cta-note,.home-v3-proof span{color:#aebdd0!important}
+.home-v3-lead{color:#d3deea!important;font-size:18px!important}
+.home-v3-btn.primary{background:#c9a84c!important;color:#0f2035!important;border-color:#c9a84c!important}
+.home-v3-btn:not(.primary){background:transparent!important;color:#fff!important;border-color:rgba(255,255,255,.35)!important}
+.home-v3-visual{perspective:1600px}
+.home-v3-shot.accounts{width:100%!important;transform:rotateY(-9deg) rotateX(3deg);box-shadow:0 40px 120px rgba(0,0,0,.55),0 0 0 1px rgba(201,168,76,.25)!important;border-color:rgba(255,255,255,.12)!important}
+.home-v3-shot:not(.accounts){display:none!important}
+.home-v3-visual::before{content:"";position:absolute;inset:8% 4% 0 8%;background:radial-gradient(closest-side,rgba(201,168,76,.28),transparent);filter:blur(30px)}
+@media(max-width:900px){.home-v3-hero{padding:56px 18px 44px!important}.home-v3-hero-inner{grid-template-columns:1fr!important}.home-v3-title{font-size:64px!important}.home-v3-shot.accounts{transform:none}}
+.home-v3-title em,.home-v3-title span{background:none!important;text-decoration:none!important;white-space:nowrap}.home-v3-title em::after,.home-v3-title span::after,.home-v3-title::after{display:none!important}.home-v3-title{white-space:normal}@media(max-width:900px){.home-v3-title{font-size:58px!important}.home-v3-title em,.home-v3-title span{white-space:normal}}
+
+/* Entradas suaves (solo home). Sin JS o con "reducir movimiento" todo se ve normal. */
+@keyframes qfUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+.home-v3-brand,.home-v3-title,.home-v3-lead,.home-v3-actions{animation:qfUp .8s cubic-bezier(.2,.7,.2,1) both}
+.home-v3-title{animation-delay:.08s}.home-v3-lead{animation-delay:.18s}.home-v3-actions{animation-delay:.28s}
+html.qf-rv-on .qf-rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+html.qf-rv-on .qf-rv.qf-in{opacity:1;transform:none}
+}
 </style>
 
 <header class="home-v3-hero">
@@ -2600,6 +2627,14 @@ html[data-theme="dark"] .home-v3-newsletter button{background:#c9a84c;border-col
 
 
 
+<script>
+(function(){try{if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+document.addEventListener('DOMContentLoaded',function(){var els=document.querySelectorAll('.home-v3-section .home-v3-sectionhead,.home-v3-paths,.home-v3-pathlinks,.home-v3-about-copy,.home-v3-principle,.home-v3-connect');
+if(!els.length)return;document.documentElement.classList.add('qf-rv-on');
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('qf-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
+els.forEach(function(el,i){el.classList.add('qf-rv');el.style.transitionDelay=(i%3)*70+'ms';io.observe(el)});
+setTimeout(function(){els.forEach(function(el){el.classList.add('qf-in')})},6000);});}catch(e){}})();
+</script>
 </main>
 
 
