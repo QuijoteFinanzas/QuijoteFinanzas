@@ -31,16 +31,17 @@ window.QF_CUENTAS_DATA = [
     "banco": "Monzo · Hucha remunerada potenciada",
     "logoDomain": "monzo.com",
     "tae": 4,
-    "limite": "Potenciada: máximo depósito 5.000 € · estándar hasta 100.000 €",
-    "duracion": "4,00% TAE fijo durante 12 meses desde la apertura",
+    "limite": "Potenciada: 5.000 € de límite conjunto de principal entre las huchas potenciadas de la cuenta personal · estándar hasta 100.000 €",
+    "duracion": "4,00% TAE fijo durante 12 meses · el plazo empieza al abrir la primera hucha potenciada, aunque esté vacía, y no se reinicia al abrir otra",
     "fgd": "Irlanda",
     "pro": "Sin comisiones, nómina, recibos ni compras obligatorias; disponibilidad instantánea",
     "con": "La potenciada no admite más de 5.000 €; para más saldo, hucha estándar aparte al 2,50% TAE / 2,47% TIN",
-    "extra": "4,00% TAE / 3,93% TIN fijo 12 meses; intereses mensuales. Apertura de la hucha antes del 31/12/2026; requiere cuenta corriente Monzo al 0% TAE. Contratación abierta, verificación documental sin alta real.",
+    "extra": "4,00% TAE / 3,93% TIN fijo 12 meses; intereses mensuales. Al terminar los 12 meses, el saldo pasa a una hucha estándar al tipo vigente en ese momento. Altas de la hucha potenciada hasta el 31/12/2026; los 12 meses de cada cliente empiezan al abrir su primera hucha potenciada. Requiere cuenta corriente Monzo al 0% TAE. Contratación abierta, verificación documental sin alta real.",
     "expiresOn": "2026-12-31",
     "url": "https://monzo.com/es/ahorros/huchas-remuneradas",
     "status": "confirmado",
-    "verifiedAt": "2026-11-09",
+    "verifiedAt": "2026-12-09",
+    "reviewedAt": "2026-12-09",
     "tin": 3.93,
     "productId": "monzo-hucha-remunerada-potenciada",
     "id": "con-monzo-hucha-remunerada-potenciada",
@@ -62,8 +63,10 @@ window.QF_CUENTAS_DATA = [
     "con": "La TAE representativa oficial varía entre 1,54% y 3,16%; no es una TAE uniforme para todos los saldos",
     "extra": "3,11% TIN sólo sobre el saldo que supera el máximo del semestre natural anterior; debajo del umbral: 1,61% TIN hasta 10.000 € y 1,51% TIN en el resto. Umbral recalculado el 01/01 y 01/07; tipos variables.",
     "url": "https://help.bunq.com/es-es/articles/tae-vs-tin",
+    "fiscalNote": "Desde el 01/01/2027, bunq anuncia una retención española del 19 % sobre los intereses del ahorro y los depósitos elegibles de la sucursal local con IBAN español. Para clientes anteriores, la invitación y el plazo indicado en la app prevalecen; la ayuda pública no aclara si el 31/12/2026 está incluido. Nota independiente del recálculo semestral del umbral.",
     "status": "confirmado",
     "verifiedAt": "2026-11-09",
+    "reviewedAt": "2026-12-09",
     "productId": "bunq-cuenta-de-ahorro",
     "id": "con-bunq-cuenta-de-ahorro",
     "sourceUrl": "https://help.bunq.com/es-es/articles/tae-vs-tin",
@@ -105,7 +108,7 @@ window.QF_CUENTAS_DATA = [
     "fgdClass": "fgd-de",
     "pro": "Liquidez total, IBAN español y sin nómina ni permanencia",
     "con": "Efectivo en cuenta colectiva con bancos asociados; garantía de los sistemas alemán, francés o irlandés según el banco, hasta 100.000 € por cliente y entidad. No equivale a un FGD único sobre todo el efectivo.",
-    "extra": "Oferta promocional para nuevos clientes: 4,07% TAE (4% TIN) sobre efectivo de hasta 20.000 €, hasta el 01/03/2027. Después se aplica el tipo del BCE vigente; la TAE del ejemplo supone que el BCE no varía. Ejemplo oficial: 20.000 € con alta el 12/11/2026 generarían 590,42 € al año.",
+    "extra": "Oferta promocional para nuevos clientes: 4,07% TAE (4% TIN) sobre efectivo de hasta 20.000 €, hasta el 01/03/2027. Después se aplica el tipo del BCE vigente; la TAE del ejemplo supone que el BCE no varía. Ejemplo oficial: 20.000 € con alta el 12/11/2026 generarían 590,42 € al año. El saldo que supere los 20.000 € se remunera al tipo base variable (hoy 2,50% TIN / 2,53% TAE).",
     "url": "https://traderepublic.com/es-es/interes",
     "status": "confirmado",
     "verifiedAt": "2026-12-02",
@@ -115,7 +118,7 @@ window.QF_CUENTAS_DATA = [
     "rankingEligible": true,
     "tin": 4.0,
     "expiresOn": "2027-03-01",
-    "reviewedAt": "2026-12-01"
+    "reviewedAt": "2026-12-09"
   },
   {
     "tab": "con",
@@ -361,6 +364,31 @@ window.QF_CUENTAS_DATA = [
   },
   {
     "tab": "sin",
+    "rank": 98,
+    "banco": "Trade Republic · Cuenta conjunta",
+    "logoDomain": "traderepublic.com",
+    "tae": 2.53,
+    "tin": 2.5,
+    "limite": "Sin tope remunerado",
+    "duracion": "2,53% TAE variable (2,50% TIN) tras activar los intereses en la app · abono mensual",
+    "fgd": "Por confirmar",
+    "pro": "Dos titulares, cada uno con su cuenta personal de Trade Republic en el mismo país; IBAN compartido y tarjeta virtual gratuita por titular",
+    "con": "Garantía de depósitos aplicable aún sin confirmar",
+    "extra": "Ficha preparada el 09/12/2026 a partir de la página oficial de la cuenta conjunta. Fuera del ranking y de la Foto rápida hasta confirmar disponibilidad y garantía aplicable.",
+    "url": "https://traderepublic.com/es-es/joint-account",
+    "status": "pendiente",
+    "verifiedAt": "2026-12-09",
+    "reviewedAt": "2026-12-09",
+    "pendingReason": "Anunciada por Trade Republic (página oficial consultada el 09/12/2026): cuenta conjunta para dos titulares con cuenta personal en el mismo país, 2,53% TAE variable (2,50% TIN) tras activar intereses, sin tope remunerado, abono mensual y tarjeta virtual gratuita por titular. Pendiente: confirmar disponibilidad efectiva y el sistema de garantía aplicable; hasta entonces la ficha no indica cobertura.",
+    "partialFacts": "Confirmado en la página oficial el 09/12/2026: existencia de la cuenta conjunta, 2,53% TAE (2,5% TIN), IBAN compartido y tarjetas virtuales gratuitas. Sin acreditar: el sistema de garantía de depósitos aplicable a la conjunta.",
+    "productId": "trade-republic-cuenta-conjunta",
+    "id": "sin-trade-republic-cuenta-conjunta",
+    "sourceUrl": "https://traderepublic.com/es-es/joint-account",
+    "rankingEligible": false
+  },
+
+  {
+    "tab": "sin",
     "rank": 2,
     "banco": "Wizink · Cuenta de Ahorro",
     "logoDomain": "wizink.es",
@@ -490,13 +518,14 @@ window.QF_CUENTAS_DATA = [
     "con": "Solo nuevos clientes que no hayan contratado productos de ahorro en Raisin",
     "extra": "Al finalizar los 3 meses puedes devolver el dinero a Cuenta Raisin o moverlo a otro producto mediante Cambio Inteligente. Nuevas solicitudes hasta el 8/12/2026; si solicitas antes, activación hasta el 15/12/2026 (la solicitud se cancela el 16/12 si no llegan los fondos). Consulta oficial del 08/12/2026.",
     "url": "https://www.raisin.com/es-es/cuenta-ahorro/cuenta-bienvenida/",
-    "status": "confirmado",
+    "closedNote": "Altas cerradas el 08/12/2026 para nuevas solicitudes. Las solicitudes previas pueden completarse hasta el 15/12/2026; si los fondos no llegan, la solicitud se cancela el 16/12/2026. Las cuentas ya activadas conservan su remuneración: el cierre de altas no es el fin de la remuneración.",
+    "status": "cerrada",
     "verifiedAt": "2026-12-08",
     "productId": "raisin-cuenta-bienvenida",
     "id": "con-raisin-cuenta-bienvenida",
     "sourceUrl": "https://www.raisin.com/es-es/cuenta-ahorro/cuenta-bienvenida/",
     "rankingEligible": true,
-    "reviewedAt": "2026-12-08",
+    "reviewedAt": "2026-12-09",
     "tae": 3.3,
     "tin": 3.25
   },
@@ -2049,11 +2078,17 @@ window.QF_CUENTAS_UPDATED = "19/11/2026";
 window.QF_CUENTAS_TODAY=function(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());};
 window.QF_CUENTAS_SELECT=function(tab,mode){
  var today=window.QF_CUENTAS_TODAY(),r=(window.QF_CUENTAS_DATA||[]).filter(function(c){return c.tab===tab&&(!c.startsOn||c.startsOn<=today)&&(!c.expiresOn||c.expiresOn>=today);}).sort(function(a,b){return (a.rank||99)-(b.rank||99);});
- var confirmed=r.filter(function(c){return c.status==='confirmado';}),pending=r.filter(function(c){return c.status!=='confirmado';});
+ var confirmed=r.filter(function(c){return c.status==='confirmado';}),pending=r.filter(function(c){return c.status==='pendiente';});
  var n=0;confirmed=confirmed.map(function(c){var x=Object.assign({},c);x.rank=c.rankingEligible===false?null:++n;return x;});
  if(mode==='pending')return pending;
  if(mode==='ranked')return confirmed.filter(function(c){return c.rankingEligible!==false&&!c.tinBlock;});
  return confirmed;
+};
+window.QF_CUENTAS_CLOSED_HTML=function(tab){
+ var rows=(window.QF_CUENTAS_DATA||[]).filter(function(c){return c.tab===tab&&c.status==='cerrada';});
+ if(!rows.length)return '';
+ var esc=function(v){return String(v==null?'':v).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
+ return '<details class="qc-closed" style="margin-top:16px;padding:16px;border:1px solid #8a97a5;border-radius:12px"><summary>Altas cerradas ('+rows.length+')</summary><p>Ofertas que ya no admiten nuevas solicitudes. El cierre de altas no cambia las condiciones de las cuentas ya activadas.</p>'+rows.map(function(c){return '<div style="padding:12px 0;border-top:1px solid #8a97a5"><strong>'+esc(c.banco)+'</strong>'+(c.duracion?'<p>'+esc(c.duracion)+'</p>':'')+(c.closedNote?'<p>'+esc(c.closedNote)+'</p>':'')+'</div>';}).join('')+'</details>';
 };
 window.QF_CUENTAS_PENDING_HTML=function(tab){
  var rows=window.QF_CUENTAS_SELECT(tab,'pending');if(!rows.length)return '';
