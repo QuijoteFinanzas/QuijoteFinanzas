@@ -270,7 +270,7 @@ def check_quijocuentas() -> None:
         if row.get('id') in seen:
             err(f"QuijoCuentas: id duplicado: {row.get('id')}")
         seen.add(row.get('id'))
-        if row.get('status') not in ('confirmado', 'pendiente'):
+        if row.get('status') not in ('confirmado', 'pendiente', 'cerrada'):
             err(f"QuijoCuentas: estado inválido: {label}")
         if row.get('status') == 'pendiente' and (row.get('rankingEligible') or not row.get('pendingReason')):
             err(f"QuijoCuentas: pendiente elegible o sin motivo: {label}")
