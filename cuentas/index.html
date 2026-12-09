@@ -124,7 +124,7 @@ html[data-theme="dark"] .cuenta-ref{color:#d7b85d}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","name":"QuijoCuentas: compara cuentas y depósitos en España","url":"https://quijotefinanzas.com/cuentas/","description":"Comparativa mensual interactiva de cuentas remuneradas, cuentas nómina, depósitos y promociones bancarias con fuentes oficiales.","inLanguage":"es-ES","dateModified":"2026-11-26","isPartOf":{"@type":"WebSite","name":"Don Quijote de las Finanzas","url":"https://quijotefinanzas.com/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Inicio","item":"https://quijotefinanzas.com/"},{"@type":"ListItem","position":2,"name":"QuijoCuentas","item":"https://quijotefinanzas.com/cuentas/"}]}]}</script>
 <script>(function(){try{var t=localStorage.getItem('qf-theme');if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});</script><script async src="https://www.googletagmanager.com/gtag/js?id=G-S4VBMV5WPN"></script><script>gtag('js',new Date());gtag('config','G-S4VBMV5WPN',{anonymize_ip:true});</script>
-<script src="/assets/quijocuentas-data.js?v=20261208raisin1"></script>
+<script src="/assets/quijocuentas-data.js?v=20261209a"></script>
 <script src="/assets/quijocuentas-historico.js?v=20261126"></script>
 </head>
 <body><div class="top"><div class="topin"><a class="brand" href="/"><img src="/logo.png" alt="" width="34" height="34"><span>QuijoteFinanzas</span></a><div class="topnav"><a href="/mejores-cuentas-remuneradas.html">Cuentas remuneradas</a><a href="/mejores-depositos/">Depósitos</a><a href="/calculadoras/">Calculadoras</a><button class="theme" onclick="qfTheme()" aria-label="Cambiar tema">◐</button></div></div></div>
@@ -159,6 +159,7 @@ html[data-theme="dark"] .cuenta-ref{color:#d7b85d}
 <li><strong>Verificación del 2/12 con fuentes oficiales:</strong> BiG Gran Depósito 3 meses reverificado en su web oficial (4,00% TAE confirmado) y nueva ficha BBVA «300 Nómina / Pensión» en Promos: 300 € brutos por nueva nómina o pensión ≥800 €, solo por invitación de BBVA, fuera del ranking al no poder solicitarse. Fuente: bases legales oficiales de BBVA.</li>
 <li><strong>Reverificación sin condiciones del 2/12:</strong> confirmadas en sus webs oficiales Wizink (2,30%), Pibank (2,02%), Cajamar Wefferent (2,01% hasta 50.000 €), BiG Gran Cuenta (2,00%) y Pichincha (1,51%). Trade Republic: confirmada la oferta de nuevos clientes (4,07% TAE hasta 20.000 € hasta el 01/03/2027, en «con condiciones»); el tipo base sigue sin acreditarse para el resto de clientes y la ficha se mantiene fuera del ranking. Indexa Capital / A&G (2,00% variable) confirmada en «con condiciones».</li>
 <li><strong>Correcciones del 3/12:</strong> Renault Bank renueva sus Depósitos Tú+: 3,34% / 3,55% / 3,65% TAE a 12 / 24 / 36 meses (TIN 3,30 / 3,50 / 3,60), condiciones vigentes hasta el 22/12/2026; a 24 meses HoistSpar sigue por delante (3,70% TAE). Renault Cuenta Contigo queda fuera del ranking confirmado: para altas desde el 03/12 la web comercial indica 2,63% TAE y la información precontractual global 2,73% TAE; la promoción anterior (3,00% TIN) cerró el 02/12 y no aplica a nuevas altas. Cetelem Suma precisa dos condiciones de sus bases: primer pago con la tarjeta en los 30 días naturales desde la activación de la cuenta y pérdida de las devoluciones futuras sin reactivación si se incumple un mes posterior. Cetelem Ahorro 3×3: las bases exigen contratar y activar hasta el 15/12 inclusive. Revisión parcial: no sustituye la revisión general del 09/11.</li>
+<li><strong>Correcciones del 9/12:</strong> Raisin Cuenta Bienvenida cierra altas (nuevas solicitudes hasta el 08/12; las solicitudes previas pueden completarse hasta el 15/12 y se cancelan el 16/12 si no llegan los fondos) y pasa a «Altas cerradas»; las cuentas activadas conservan su remuneración. Monzo precisa el inicio del plazo al 4 % (primera hucha potenciada, aunque esté vacía, sin reinicio al abrir otra; límite conjunto de 5.000 €) y el pase a hucha estándar al terminar. bunq anuncia una retención española del 19 % sobre los intereses desde el 01/01/2027, sin cambios de tipos ni de ranking. Trade Republic: nueva ficha de cuenta conjunta (2,53 % TAE variable) fuera del ranking y de la Foto rápida hasta confirmar disponibilidad y garantía; la individual aclara que el exceso sobre 20.000 € remunera al tipo base variable. Revisión parcial: no sustituye la revisión general del 09/11.</li>
 <li><strong>Caducidades:</strong> último día inclusivo, calendario deMadrid y renumeración sin huecos al cargar o cambiar de día. Los referidos no alteran el orden.</li>
 </ul>
 
@@ -312,6 +313,7 @@ function qcHistHtml(c){
       } else {
         if(c.duracion) details+='<div class="cuenta-detail">⏱ '+qcEsc(c.duracion)+'</div>';
         if(c.extra) details+='<div class="cuenta-detail">📌 '+qcEsc(c.extra)+'</div>';
+        if(c.fiscalNote) details+='<div class="cuenta-detail">🧾 '+qcEsc(c.fiscalNote)+'</div>';
       }
       return '<div class="cuenta-card'+(isTop?' top':'')+'"'+(esPromo?' data-promo-card="'+qcEsc(c.promoId||'')+'"':'')+'>'
         +'<div class="cuenta-top"><div>'+(isTop?'<div class="cuenta-rank">'+rankLabel+'</div>':'')+'<div class="cuenta-identity">'+qcLogoHtml(c)+'<div class="cuenta-banco">'+qcBankHtml(c.banco,esPromo?c.title:'')+'</div></div></div>'
@@ -327,6 +329,7 @@ function qcHistHtml(c){
     }
     html+='<p class="cuentas-disclaimer">⚠️ Revisión realizada el '+qcEsc(mes)+' con las condiciones publicadas por las entidades. Las promociones pueden cambiar o cerrarse antes de la siguiente actualización: verifica siempre la fuente oficial antes de contratar. No se muestran invitaciones ni referidos sin haber comprobado antes su compatibilidad y privacidad. La cobertura indicada depende del sistema de garantía y de la entidad que custodie el dinero.</p>';
     html+=window.QF_CUENTAS_PENDING_HTML(cuentasTab);
+    html+=(window.QF_CUENTAS_CLOSED_HTML?window.QF_CUENTAS_CLOSED_HTML(cuentasTab):'');
     container.innerHTML=html;
   };
 
