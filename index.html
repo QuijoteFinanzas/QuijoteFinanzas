@@ -1650,7 +1650,7 @@ html[data-theme="dark"] #calculadoras .calc-seo-link{color:#9fb2c4}
 html[data-theme="dark"] #calculadoras .calc-seo-link:hover{color:#d7b457}
 @media(max-width:520px){#calculadoras .calc-seo-link{font-size:11px;padding-left:1px;padding-right:1px}}
 </style>
-<script defer src="/assets/quijocuentas-data.js?v=20261208raisin1"></script>
+<script defer src="/assets/quijocuentas-data.js?v=20261209a"></script>
 <style>
 /* Accesibilidad (tanda 1): contraste AA en tema claro, foco visible, enlace de salto y movimiento reducido */
 :root{--focus-ring:#8b6a15}
@@ -4024,6 +4024,7 @@ document.addEventListener('DOMContentLoaded', function(){
       } else {
         if(c.duracion) details+='<div class="cuenta-detail">⏱ '+qcEsc(c.duracion)+'</div>';
         if(c.extra) details+='<div class="cuenta-detail">📌 '+qcEsc(c.extra)+'</div>';
+        if(c.fiscalNote) details+='<div class="cuenta-detail">🧾 '+qcEsc(c.fiscalNote)+'</div>';
       }
       return '<div class="cuenta-card'+(isTop?' top':'')+'"'+(esPromo?' data-promo-card="'+qcEsc(c.promoId||'')+'"':'')+'>'
         +'<div class="cuenta-top"><div>'+(isTop?'<div class="cuenta-rank">'+rankLabel+'</div>':'')+'<div class="cuenta-identity">'+qcLogoHtml(c)+'<div class="cuenta-banco">'+qcBankHtml(c.banco,esPromo?c.title:'')+'</div></div></div>'
@@ -4039,6 +4040,7 @@ document.addEventListener('DOMContentLoaded', function(){
     }
     html+='<p class="cuentas-disclaimer">⚠️ Revisión realizada el '+qcEsc(mes)+' con las condiciones publicadas por las entidades. Las promociones pueden cambiar o cerrarse antes de la siguiente actualización: verifica siempre la fuente oficial antes de contratar. No se muestran invitaciones ni referidos sin haber comprobado antes su compatibilidad y privacidad. La cobertura indicada depende del sistema de garantía y de la entidad que custodie el dinero.</p>';
     html+=window.QF_CUENTAS_PENDING_HTML(cuentasTab);
+    html+=(window.QF_CUENTAS_CLOSED_HTML?window.QF_CUENTAS_CLOSED_HTML(cuentasTab):'');
     container.innerHTML=html;
   };
 
