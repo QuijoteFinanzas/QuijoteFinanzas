@@ -1,6 +1,6 @@
 // Calendario económico QuijoteFinanzas · fuentes oficiales verificadas
 // Horas: hora de Madrid (CET, invierno). Revisar DST en la revisión de primavera.
-window.QF_CAL_META = { reviewed: '9 dic 2026', nextReview: 'semana del 28 dic 2026' };
+window.QF_CAL_META = { reviewed: '10 dic 2026', nextReview: 'semana del 28 dic 2026' };
 window.QF_CAL = [
   // ── Noviembre 2026 ─────────────────────────────────────────────
   { date: '2026-11-02', time: '16:00', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM manufacturero (octubre)', what: 'Fuente: ISM.', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/', result: '55,5 puntos (54,5 en septiembre): 10 meses seguidos en expansión.' },
@@ -22,7 +22,7 @@ window.QF_CAL = [
   { date: '2026-12-03', time: '16:00', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM servicios (noviembre)', what: 'Fuente: ISM.', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/services/november/', result: '55,8 puntos (54,5 en octubre): 29 meses en expansión.' },
   { date: '2026-12-04', time: '14:30', zone: 'EE. UU.', cat: 'Empleo', title: 'Nóminas no agrícolas y tasa de paro (noviembre)', what: 'El dato de empleo que más mueve el mercado. Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/empsit.htm', result: '-6.000 empleos (octubre revisado: +144.000); paro en el 4,0% (4,1% en octubre).' },
   { date: '2026-12-09', time: '20:00', timeNote: 'hora habitual', zone: 'EE. UU.', cat: 'Tipos', title: 'Fed: decisión de tipos y rueda de prensa', what: 'Reunión del FOMC del 8-9 dic, con proyecciones. Fuente: Reserva Federal.', url: 'https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm', result: 'Sube los tipos 25 puntos básicos, hasta el rango 4,00-4,25% (3,75-4,00% en octubre). Voto unánime: 12-0.' },
-  { date: '2026-12-10', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'IPC de EE. UU. (noviembre)', what: 'Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/cpi.htm' },
+  { date: '2026-12-10', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'IPC de EE. UU. (noviembre)', what: 'Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/cpi.htm', result: '-0,1% mensual (+0,4% en octubre); 3,7% interanual. Subyacente: 2,9% interanual (+0,2% mensual).' },
   { date: '2026-12-15', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC de España, dato final (noviembre)', what: 'Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/es/calenHTML.htm' },
   { date: '2026-12-16', time: '09:30', timeNote: 'ZE a las 10:00', zone: 'ZE', cat: 'Actividad', title: 'PMI adelantados de Alemania y zona euro (diciembre)', what: 'Lectura adelantada de actividad. Fuente: S&P Global.', url: 'https://www.pmi.spglobal.com/Public/Home/PressRelease' },
   { date: '2026-12-17', time: '—', zone: 'ZE', cat: 'Inflación', title: 'IPC de la zona euro, dato final (noviembre)', what: 'Fuente: Eurostat.', url: 'https://ec.europa.eu/eurostat/news/release-calendar' },
