@@ -1,4 +1,4 @@
-/* QuijoCuentas: datos revisados el 09/11/2026. Estado por oferta; no todos los pendientes son ofertas vigentes.
+/* QuijoCuentas: datos revisados el 07/12/2026. Estado por oferta; no todos los pendientes son ofertas vigentes.
    Dinero nuevo solo es requisito de acceso; no equivale a vinculación.
    expiresOn: último día de contratación, inclusivo. */
 window.QF_CUENTAS_DATA = [
@@ -870,21 +870,21 @@ window.QF_CUENTAS_DATA = [
     "rank": 3,
     "banco": "HoistSpar · Depósitos",
     "logoDomain": "hoistspar.es",
-    "tae": 3.7,
+    "tae": 3.71,
     "limite": "1 € – 90.000 € por cliente",
-    "duracion": "3,17% 3 m · 3,50% 6 m · 3,60% 12 m · 3,70% 24 m",
+    "duracion": "3,17% 3 m · 3,50% 6 m · 3,71% 12 m · 3,70% 24 m",
     "fgd": "Suecia (en SEK)",
     "pro": "Desde 1 € y plazos variados, con FGD sueco",
     "con": "Cancelación anticipada: comisión sobre el capital retirado, 1% en plazos de hasta 12 meses y 2% en plazos superiores. Garantía del sistema sueco en SEK (1.150.000 SEK por cliente), no el FGD español. Intereses pagados al vencimiento.",
-    "extra": "Oferta consultada el 01/12/2026 en la web oficial, sin fecha fin publicada. TAE / TIN: 3 m 3,17% / 3,13%; 6 m 3,50% / 3,47%; 12 m 3,60% / 3,60%; 24 m 3,70% / 3,77%. Intereses al vencimiento. Renovación automática al mismo plazo y al tipo vigente en ese momento, salvo que se modifique o cancele. Desistimiento de 14 días sin comisión. Garantía de depósitos sueca hasta 1.150.000 SEK por cliente (Riksgälden).",
+    "extra": "Oferta consultada el 07/12/2026 en la web oficial, sin fecha fin publicada. TAE / TIN: 3 m 3,17% / 3,13%; 6 m 3,50% / 3,47%; 12 m 3,71% / 3,71%; 24 m 3,70% / 3,77%. Intereses al vencimiento. Renovación automática al mismo plazo y al tipo vigente en ese momento, salvo que se modifique o cancele. Desistimiento de 14 días sin comisión. Garantía de depósitos sueca hasta 1.150.000 SEK por cliente (Riksgälden).",
     "url": "https://www.hoistspar.es/",
     "status": "confirmado",
-    "verifiedAt": "2026-12-01",
+    "verifiedAt": "2026-12-07",
     "productId": "hoistspar-dep-sitos",
     "id": "dep-sin-hoistspar-dep-sitos",
     "sourceUrl": "https://www.hoistspar.es/",
     "rankingEligible": true,
-    "reviewedAt": "2026-12-01",
+    "reviewedAt": "2026-12-07",
     "sourceUrls": [
       "https://www.hoistspar.es/",
       "https://www.hoistspar.es/globalassets/hoistspar-es/informacion-precontractual2.pdf"
@@ -2074,7 +2074,7 @@ window.QF_CUENTAS_DATA = [
     "sourceUrl": "https://www.deutsche-bank.es/dam/spain/es/pbc/docs/Cuenta-Mas_bases-legales.pdf"
   }
 ];
-window.QF_CUENTAS_UPDATED = "19/11/2026";
+window.QF_CUENTAS_UPDATED = "07/12/2026";
 window.QF_CUENTAS_TODAY=function(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());};
 window.QF_CUENTAS_SELECT=function(tab,mode){
  var today=window.QF_CUENTAS_TODAY(),r=(window.QF_CUENTAS_DATA||[]).filter(function(c){return c.tab===tab&&(!c.startsOn||c.startsOn<=today)&&(!c.expiresOn||c.expiresOn>=today);}).sort(function(a,b){return (a.rank||99)-(b.rank||99);});
