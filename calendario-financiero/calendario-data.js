@@ -1,6 +1,6 @@
 // Calendario económico QuijoteFinanzas · fuentes oficiales verificadas
 // Horas: hora de Madrid (CET, invierno). Revisar DST en la revisión de primavera.
-window.QF_CAL_META = { reviewed: '10 dic 2026', nextReview: 'semana del 28 dic 2026' };
+window.QF_CAL_META = { reviewed: '14 dic 2026', nextReview: 'semana del 28 dic 2026' };
 window.QF_CAL = [
   // ── Noviembre 2026 ─────────────────────────────────────────────
   { date: '2026-11-02', time: '16:00', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM manufacturero (octubre)', what: 'Fuente: ISM.', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/', result: '55,5 puntos (54,5 en septiembre): 10 meses seguidos en expansión.' },
@@ -37,6 +37,11 @@ window.QF_CAL = [
   { date: '2027-01-07', time: '—', zone: 'ZE', cat: 'Empleo', title: 'Tasa de paro de la zona euro (noviembre)', what: 'Fuente: Eurostat.', url: 'https://ec.europa.eu/eurostat/news/release-calendar' },
   { date: '2027-01-08', time: '14:30', zone: 'EE. UU.', cat: 'Empleo', title: 'Nóminas no agrícolas y tasa de paro (diciembre)', what: 'Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/empsit.htm' },
   { date: '2027-01-13', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'IPC de EE. UU. (diciembre)', what: 'Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/cpi.htm' },
+  { date: '2027-01-14', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC de España, dato final (diciembre)', what: 'Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/en/calenHTML.htm?q=2027' },
   { date: '2027-01-19', time: '—', zone: 'ZE', cat: 'Inflación', title: 'IPC de la zona euro, dato final (diciembre)', what: 'Fuente: Eurostat.', url: 'https://ec.europa.eu/eurostat/news/release-calendar' },
-  { date: '2027-01-27', time: '20:00', timeNote: 'hora habitual', zone: 'EE. UU.', cat: 'Tipos', title: 'Fed: decisión de tipos y rueda de prensa', what: 'Reunión del FOMC del 26-27 ene. Fuente: Reserva Federal.', url: 'https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm' }
+  { date: '2027-01-22', time: '09:30', timeNote: 'ZE a las 10:00', zone: 'ZE', cat: 'Actividad', title: 'PMI adelantados de Alemania y zona euro (enero)', what: 'Lectura adelantada de actividad. Fuente: S&P Global.', url: 'https://www.pmi.spglobal.com/Public/Home/PDF/UK_Rel_Dates' },
+  { date: '2027-01-27', time: '20:00', timeNote: 'hora habitual', zone: 'EE. UU.', cat: 'Tipos', title: 'Fed: decisión de tipos y rueda de prensa', what: 'Reunión del FOMC del 26-27 ene. Fuente: Reserva Federal.', url: 'https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm' },
+  { date: '2027-01-28', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'PCE e ingresos personales (diciembre)', what: 'El indicador de inflación que vigila la Fed. Fuente: BEA.', url: 'https://www.bea.gov/news/schedule/next-year' },
+  { date: '2027-01-28', time: '14:30', zone: 'EE. UU.', cat: 'Actividad', title: 'PIB de EE. UU., primera estimación (4T)', what: 'Primera estimación del cuarto trimestre de 2026. Fuente: BEA.', url: 'https://www.bea.gov/news/schedule/next-year' },
+  { date: '2027-01-29', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC avance de España (enero)', what: 'Primera lectura del IPC del mes. Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/en/calenHTML.htm?q=2027' },
 ];
