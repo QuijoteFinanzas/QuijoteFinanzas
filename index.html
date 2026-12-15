@@ -2988,7 +2988,7 @@ setTimeout(function(){els.forEach(function(el){el.classList.add('qf-in')})},6000
     <div class="calc-grid">
       <div class="field-group">
         <div class="field"><label for="hip-precio">Precio de la vivienda (&euro;)</label><input type="number" id="hip-precio" value="200000" min="0"></div>
-        <div class="field"><label for="hip-entrada">Entrada / ahorro (&euro;)</label><input type="number" id="hip-entrada" value="40000" min="0"></div>
+        <div class="field"><label for="hip-entrada">Entrada aplicada al precio, sin gastos (&euro;)</label><input type="number" id="hip-entrada" value="40000" min="0"></div>
         <div class="field"><label for="hip-tipo">Tipo de inter&eacute;s anual (%)</label><input type="number" id="hip-tipo" value="3.5" step="0.1" min="0" max="20"></div>
         <div class="field"><label for="hip-plazo">Plazo (a&ntilde;os)</label><input type="number" id="hip-plazo" value="30" min="1" max="40"></div>
         <button class="calc-btn" data-run="hipoteca">Calcular &rarr;</button>
@@ -3195,7 +3195,7 @@ setTimeout(function(){els.forEach(function(el){el.classList.add('qf-in')})},6000
 
         <div id="fiscal-pension-fields" style="display:none">
           <div class="field"><label for="pen-type">Tipo de pensión/prestación</label><select id="pen-type"><option value="jubilacion">Jubilación ordinaria</option><option value="ipt">Incapacidad permanente total</option><option value="ipa">Incapacidad permanente absoluta</option><option value="gran">Gran incapacidad</option><option value="viudedad">Viudedad</option><option value="orfandad">Orfandad</option><option value="clases">Clases Pasivas · jubilación ordinaria</option><option value="otra">Otra pensión/prestación sujeta</option></select></div>
-          <div class="field" id="pen-orf-wrap" style="display:none"><label for="pen-orf-cond">¿El huérfano es menor de 22 años o está incapacitado para todo trabajo?</label><select id="pen-orf-cond"><option value="exenta" selected>Sí · exenta (art. 7.h LIRPF, régimen público)</option><option value="sujeta">No · tributa como rendimiento del trabajo</option></select><span style="font-size:11px;color:var(--muted);display:block;margin-top:3px">La orfandad solo está exenta si la pagan la Seguridad Social o Clases Pasivas y el beneficiario es menor de 22 años o está incapacitado para todo trabajo.</span></div>
+          <div class="field" id="pen-orf-wrap" style="display:none"><label for="pen-orf-cond">¿Es una pensión de orfandad del INSS o de otro régimen público español?</label><select id="pen-orf-cond"><option value="exenta" selected>Sí · exenta (art. 7.h LIRPF, régimen público)</option><option value="sujeta">No · modelar como prestación sujeta</option></select><span style="font-size:11px;color:var(--muted);display:block;margin-top:3px">La pensión de orfandad contributiva del INSS está exenta de IRPF; aquí no se determinan los requisitos para percibirla.</span></div>
           <div class="field"><label for="pen-monthly">Bruto por paga (&euro;)</label><input type="number" id="pen-monthly" value="1500" min="0"></div>
           <div class="field"><label for="pen-pagas">Número de pagas del ejercicio</label><select id="pen-pagas"><option value="12">12</option><option value="14" selected>14</option></select></div>
         </div>
@@ -3293,7 +3293,7 @@ setTimeout(function(){els.forEach(function(el){el.classList.add('qf-in')})},6000
     <div class="calc-grid">
       <div class="field-group">
         <div class="field"><label for="avs-precio">Precio del piso (&euro;)</label><input type="number" id="avs-precio" value="250000" min="0"></div>
-        <div class="field"><label for="avs-entrada">Entrada disponible (&euro;)</label><input type="number" id="avs-entrada" value="50000" min="0"></div>
+        <div class="field"><label for="avs-entrada">Entrada aplicada al precio, sin gastos (&euro;)</label><input type="number" id="avs-entrada" value="50000" min="0"></div>
         <div class="field"><label for="avs-tipo">Tipo hipoteca (%)</label><input type="number" id="avs-tipo" value="3.5" step="0.1" min="0" max="15"></div>
         <div class="field"><label for="avs-plazo">Plazo hipoteca (a&ntilde;os)</label><input type="number" id="avs-plazo" value="25" min="5" max="40"></div>
         <div class="field"><label for="avs-alquiler">Alquiler mensual equivalente (&euro;)</label><input type="number" id="avs-alquiler" value="1000" min="0"></div>
@@ -4217,7 +4217,7 @@ document.addEventListener('DOMContentLoaded', function(){
       rr('Total pagado',fmtEUR(totalPagado))+
       rr('Total intereses',fmtEUR(totalIntereses),'o')+
       rr('% sobre capital',fmtPct(totalIntereses/Math.max(capital,1)*100),'o')+
-      rr('Entrada',fmtEUR(entrada))+
+      rr('Entrada aplicada al precio (sin impuestos ni gastos)',fmtEUR(entrada))+
       rr('Plazo',plazo+' años');
     document.getElementById('hip-chart-wrap').style.display='block';
     document.getElementById('hip-cta').style.display='flex';
@@ -4474,9 +4474,9 @@ document.addEventListener('DOMContentLoaded', function(){
   }
 
   // Exenciones (LIRPF art. 7): f) incapacidad permanente absoluta y gran invalidez de la Seguridad Social;
-  // h) orfandad de regímenes públicos solo si el beneficiario es menor de 22 años o está incapacitado para todo trabajo.
+  // h) La pensión de orfandad contributiva del régimen público está exenta. No confundir con pensión en favor de familiares.
   function pensionTaxability(type,orfCond){if(type==='ipa'||type==='gran')return 0;if(type==='orfandad')return orfCond==='sujeta'?1:0;return 1;}
-  function pensionExemptReason(type){return type==='orfandad'?'Exenta (art. 7.h LIRPF: orfandad, menor de 22 años o incapacitado)':'Exenta (art. 7.f LIRPF: incapacidad absoluta o gran invalidez)';}
+  function pensionExemptReason(type){return type==='orfandad'?'Exenta (art. 7.h LIRPF: pensión de orfandad del régimen público)':'Exenta (art. 7.f LIRPF: incapacidad absoluta o gran invalidez)';}
   // Mínimo del algoritmo de RETENCIONES AEAT 2026 (RIRPF art. 84): mismo criterio de edad que la cuota anual, >=65 / >=75 a 31/12.
   function familyMinimum(birthYear,numDesc,numUnder3,disability,descShare){
     var age=ageAtTaxYear(birthYear), min=5550, share=(+descShare===0.5?0.5:1); if(age>=65)min+=1150;if(age>=75)min+=1400;
@@ -4564,7 +4564,7 @@ document.addEventListener('DOMContentLoaded', function(){
         '<div style="font-weight:700;margin:16px 0 8px">C. AJUSTE RENTA</div>'+rr('Retenciones previstas',fmtEUR(wh.annual))+rr('Diferencia estimada',fmtEUR(ann.irpf-wh.annual),(ann.irpf-wh.annual)>0?'o':'g')+rr('Resultado',Math.abs(ann.irpf-wh.annual)<1?'Aprox. neutro':((ann.irpf-wh.annual)>0?'A ingresar':'A devolver'),(ann.irpf-wh.annual)>0?'o':'g'); html+=fiscalCcaaValidationNote(c.ccaa); chart=[ann.net,ann.irpf,ss];
     } else if(mode==='pension'){
       var typ=fiscalVal('pen-type'),pay=fiscalNum('pen-monthly'),pays=parseInt(fiscalVal('pen-pagas'))||14,gross=pay*pays,taxable=pensionTaxability(typ,fiscalVal('pen-orf-cond'))>0;
-      if(!taxable){html=rr('Pensión bruta anual',fmtEUR(gross))+rr('Tratamiento fiscal',pensionExemptReason(typ),'g')+rr('Cuota anual estimada de IRPF',fmtEUR(0),'g')+rr('Cotización del pensionista',fmtEUR(0))+rr('Neto estimado por paga',fmtEUR(pay),'g')+'<div class="disclaimer" style="margin-top:14px">'+(typ==='orfandad'?'Si el beneficiario tiene 22 años o más y no está incapacitado para todo trabajo, o la pensión no procede de un régimen público, la orfandad tributa: elige «No» en la pregunta anterior.':'La exención exige que la incapacidad la reconozca la Seguridad Social (o mutualidad alternativa, con límite). La incapacidad permanente total tributa.')+'</div>';chart=[gross,0,0];}
+      if(!taxable){html=rr('Pensión bruta anual',fmtEUR(gross))+rr('Tratamiento fiscal',pensionExemptReason(typ),'g')+rr('Cuota anual estimada de IRPF',fmtEUR(0),'g')+rr('Cotización del pensionista',fmtEUR(0))+rr('Neto estimado por paga',fmtEUR(pay),'g')+'<div class="disclaimer" style="margin-top:14px">'+(typ==='orfandad'?'La pensión de orfandad contributiva del INSS está exenta. El cálculo no determina si se tiene derecho a percibirla ni si hay que declarar por otras rentas.':'La exención exige que la incapacidad la reconozca la Seguridad Social (o mutualidad alternativa, con límite). La incapacidad permanente total tributa.')+'</div>';chart=[gross,0,0];}
       else {var wh=calcWithholding2026({kind:'pension',retrib:gross,contributions:0,birthYear:c.birthYear,situation:c.situation,numDesc:c.numDesc,under3:c.under3,descShare:c.descShare,disability:c.disability,taxable:true});var ann=calcAnnualIRPF2026({gross:gross,contributions:0,ccaa:c.ccaa,birthYear:c.birthYear,numDesc:c.numDesc,under3:c.under3,descShare:c.descShare,disability:c.disability,serviceWorkGross:0,otherNonServiceIncome:gross});var bankAnnual=gross-wh.annual;
         html='<div style="font-weight:700;margin-bottom:8px">A. COBRO</div>'+rr('Pensión bruta anual',fmtEUR(gross))+rr('Cotización del pensionista',fmtEUR(0))+rr('Gasto general de rendimientos del trabajo',fmtEUR(wh.gastos))+rr('Reducción pensionista (solo retenciones)',fmtEUR(wh.pensionAdj))+rr('Base para retención',fmtEUR(wh.base))+rr('Tipo de retención estimado',fmtPct(wh.rate),'o')+rr('Retención anual estimada',fmtEUR(wh.annual),'o')+rr('NETO ESTIMADO COBRADO POR PAGA',fmtEUR(bankAnnual/pays),'g')+
         '<div style="font-weight:700;margin:16px 0 8px">B. IRPF ANUAL</div>'+(ann.workDeduction>0?rr('Deducción 2026 por rendimientos del trabajo',fmtEUR(ann.workDeduction),'g'):'')+rr('Cuota anual estimada de IRPF',fmtEUR(ann.irpf),'o')+rr('Tipo efectivo final',fmtPct(ann.effective),'o')+rr('Neto económico anual después de IRPF',fmtEUR(ann.net),'g')+rr('NETO FISCAL MEDIO DESPUÉS DE REGULARIZAR IRPF',fmtEUR(ann.net/pays))+
@@ -4681,7 +4681,7 @@ document.addEventListener('DOMContentLoaded', function(){
       if(m%12===0){var buyerEquity=valor*(1-saleCost)-saldo;labels.push('Año '+(m/12));buySeries.push(+buyerEquity.toFixed(2));rentSeries.push(+portfolio.toFixed(2));}
     }
     var equity=valor*(1-saleCost)-saldo,diff=equity-portfolio,better=diff>=0?'Comprar':'Alquilar';
-    document.getElementById('avs-results').innerHTML=rr('Cuota hipotecaria inicial',fmtEUR(cuota))+rr('Saldo hipotecario final',fmtEUR(saldo))+rr('Valor estimado del inmueble',fmtEUR(valor))+rr('Patrimonio neto comprando',fmtEUR(equity),diff>=0?'g':'')+rr('Patrimonio neto alquilando',fmtEUR(portfolio),diff<0?'g':'')+rr('Diferencia patrimonial estimada',fmtEUR(Math.abs(diff)),'g')+rr('Mayor patrimonio en este escenario',better,'g');
+    document.getElementById('avs-results').innerHTML=rr('Entrada aplicada al precio',fmtEUR(entrada))+rr('Impuestos y gastos de compra',fmtEUR(precio*pctCompra))+rr('Efectivo inicial total',fmtEUR(entrada+precio*pctCompra))+rr('Cuota hipotecaria inicial',fmtEUR(cuota))+rr('Saldo hipotecario final',fmtEUR(saldo))+rr('Valor estimado del inmueble',fmtEUR(valor))+rr('Patrimonio neto comprando',fmtEUR(equity),diff>=0?'g':'')+rr('Patrimonio neto alquilando',fmtEUR(portfolio),diff<0?'g':'')+rr('Diferencia patrimonial estimada',fmtEUR(Math.abs(diff)),'g')+rr('Mayor patrimonio en este escenario',better,'g');
     document.getElementById('avs-chart-wrap').style.display='block';document.getElementById('avs-cta').style.display='flex';
     if(window._avsChart)window._avsChart.destroy();window._avsChart=new Chart(document.getElementById('avs-chart').getContext('2d'),{type:'line',data:{labels:labels,datasets:[{label:'Patrimonio neto comprando',data:buySeries,borderColor:'#c9a84c',backgroundColor:'rgba(201,168,76,.08)',fill:true,tension:.35,pointRadius:1,borderWidth:2},{label:'Patrimonio neto alquilando',data:rentSeries,borderColor:'#7dd3a8',backgroundColor:'rgba(125,211,168,.08)',fill:true,tension:.35,pointRadius:1,borderWidth:2}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'rgba(184,200,216,.8)',font:{size:11},boxWidth:12}},tooltip:{callbacks:{label:function(c){return ' '+fmtEUR(c.raw);}}}},scales:{x:{ticks:{color:'rgba(184,200,216,.7)',font:{size:10},maxTicksLimit:8},grid:{color:'rgba(255,255,255,.07)'}},y:{ticks:{color:'rgba(184,200,216,.7)',font:{size:10},callback:function(v){return fmtEUR(v);}},grid:{color:'rgba(255,255,255,.07)'}}}}});
   };
@@ -4702,7 +4702,7 @@ document.addEventListener('DOMContentLoaded', function(){
     if(obj==='plazo'){var nN=(capN>0&&r>0)?Math.log(cuota/(cuota-r*capN))/Math.log(1+r):capN/cuota;mM=n-nN;intCon=cuota*nN-capN;}
     else{cuotaN=(r===0)?capN/n:capN*(r*Math.pow(1+r,n))/(Math.pow(1+r,n)-1);intCon=cuotaN*n-capN;}
     document.getElementById('am-results').innerHTML=
-      rr('Capital pendiente',fmtEUR(capital))+rr('Importe amortizado',fmtEUR(extra))+rr('Intereses sin amortizar',fmtEUR(intSin),'o')+rr('Intereses tras amortizar',fmtEUR(intCon),'g')+rr('Ahorro en intereses',fmtEUR(intSin-intCon),'g')+(obj==='plazo'?rr('Tiempo ahorrado',Math.round(mM/12*10)/10+' a\u00f1os ('+Math.round(mM)+' meses)','g'):rr('Nueva cuota mensual',fmtEUR(cuotaN),'g'));
+      rr('Capital pendiente',fmtEUR(capital))+rr('Importe amortizado',fmtEUR(extra))+rr('Intereses sin amortizar',fmtEUR(intSin),'o')+rr('Intereses tras amortizar',fmtEUR(intCon),'g')+rr('Ahorro bruto de intereses',fmtEUR(intSin-intCon),'g')+(obj==='plazo'?rr('Tiempo ahorrado',Math.round(mM/12*10)/10+' a\u00f1os ('+Math.round(mM)+' meses)','g'):rr('Nueva cuota mensual',fmtEUR(cuotaN),'g'));
     document.getElementById('am-chart-wrap').style.display='block';document.getElementById('am-cta').style.display='flex';
     if(window._amChart) window._amChart.destroy();
     window._amChart=new Chart(document.getElementById('am-chart').getContext('2d'),{type:'bar',data:{labels:['Sin amortizar','Con amortizaci\u00f3n'],datasets:[{label:'Capital',data:[+capital.toFixed(2),+capN.toFixed(2)],backgroundColor:['rgba(184,200,216,.4)','rgba(184,200,216,.4)'],borderColor:['#b8c8d8','#b8c8d8'],borderWidth:1.5},{label:'Intereses',data:[+intSin.toFixed(2),+intCon.toFixed(2)],backgroundColor:['rgba(240,160,112,.7)','rgba(125,211,168,.75)'],borderColor:['#f0a070','#7dd3a8'],borderWidth:1.5}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'rgba(184,200,216,.8)',font:{size:11},boxWidth:12}},tooltip:{callbacks:{label:function(c){return ' '+fmtEUR(c.raw);}}}},scales:{x:{stacked:true,ticks:{color:'rgba(184,200,216,.7)'},grid:{display:false}},y:{stacked:true,ticks:{color:'rgba(184,200,216,.7)',callback:function(v){return fmtEUR(v);}},grid:{color:'rgba(255,255,255,.07)'}}}}});
@@ -6935,7 +6935,7 @@ glosarioItems.sort(function(a,b){return a.title.localeCompare(b.title,"es");});
     deposito:{title:'Capital al vencimiento',main:['capital total al vencimiento'],metrics:[['capital depositado','Capital'],['intereses tras retencion','Intereses netos'],['tae equivalente','TAE']],private:true},
     irpf:{title:'Neto estimado por paga',main:['neto por paga'],metrics:[['salario bruto anual','Bruto anual'],['irpf anual','IRPF anual'],['tipo efectivo irpf','Tipo efectivo']],private:true},
     pension:{title:'Ahorro fiscal estimado',main:['ahorro fiscal'],metrics:[['aportacion anual al plan','Aportación'],['coste real estimado de la aportacion','Coste real'],['ahorro por cada 100','Ahorro / 100 €']],private:true},
-    amortizacion:{title:'Ahorro estimado en intereses',main:['ahorro en intereses'],metrics:[['importe amortizado','Amortizado'],['capital pendiente','Capital'],['tiempo ahorrado','Tiempo'],['nueva cuota mensual','Nueva cuota']],private:true},
+    amortizacion:{title:'Ahorro bruto de intereses',main:['ahorro bruto de intereses'],metrics:[['importe amortizado','Amortizado'],['capital pendiente','Capital'],['tiempo ahorrado','Tiempo'],['nueva cuota mensual','Nueva cuota']],private:true},
     alquiler:{title:'Rentabilidad neta estimada',main:['rentabilidad neta'],metrics:[['beneficio neto anual','Beneficio neto'],['inversión total','Inversión'],['rentabilidad bruta','Rent. bruta']],private:true}
   };
 
