@@ -1,6 +1,6 @@
 // Calendario económico QuijoteFinanzas · fuentes oficiales verificadas
 // Horas: hora de Madrid (CET, invierno). Revisar DST en la revisión de primavera.
-window.QF_CAL_META = { reviewed: '16 dic 2026', nextReview: 'semana del 28 dic 2026' };
+window.QF_CAL_META = { reviewed: '17 dic 2026', nextReview: 'semana del 28 dic 2026' };
 window.QF_CAL = [
   // ── Noviembre 2026 ─────────────────────────────────────────────
   { date: '2026-11-02', time: '16:00', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM manufacturero (octubre)', what: 'Fuente: ISM.', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/', result: '55,5 puntos (54,5 en septiembre): 10 meses seguidos en expansión.' },
@@ -25,8 +25,8 @@ window.QF_CAL = [
   { date: '2026-12-10', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'IPC de EE. UU. (noviembre)', what: 'Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/cpi.htm', result: '-0,1% mensual (+0,4% en octubre); 3,7% interanual. Subyacente: 2,9% interanual (+0,2% mensual).' },
   { date: '2026-12-15', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC de España, dato final (noviembre)', what: 'Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/es/calenHTML.htm', result: 'Dato final: 4,0% interanual (4,9% en octubre; avance: 4,1%); subyacente 2,6% (3,1% en octubre). Mensual: -0,6%.' },
   { date: '2026-12-16', time: '09:30', timeNote: 'ZE a las 10:00', zone: 'ZE', cat: 'Actividad', title: 'PMI adelantados de Alemania y zona euro (diciembre)', what: 'Lectura adelantada de actividad. Fuente: S&P Global.', url: 'https://www.pmi.spglobal.com/Public/Home/PressRelease', result: 'Avance de diciembre (noviembre entre paréntesis). Alemania: compuesto 53,1 (55,9), servicios 52,3 (55,1) y manufacturas 52,1 (55,1). Zona euro: compuesto 51,3 (51,9), servicios 50,9 (51,4) y manufacturas 52,1 (53,0).' },
-  { date: '2026-12-17', time: '—', zone: 'ZE', cat: 'Inflación', title: 'IPC de la zona euro, dato final (noviembre)', what: 'Fuente: Eurostat.', url: 'https://ec.europa.eu/eurostat/news/release-calendar' },
-  { date: '2026-12-17', time: '14:15', timeNote: 'rueda 14:45', zone: 'ZE', cat: 'Tipos', title: 'BCE: decisión de tipos y rueda de prensa', what: 'Reunión del 16-17 dic. Fuente: BCE.', url: 'https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html' },
+  { date: '2026-12-17', time: '—', zone: 'ZE', cat: 'Inflación', title: 'IPC de la zona euro, dato final (noviembre)', what: 'Fuente: Eurostat.', url: 'https://ec.europa.eu/eurostat/news/release-calendar', result: 'Dato final: 3,7% interanual (4,0% en octubre; avance: 3,7%). Mensual: −0,6%.' },
+  { date: '2026-12-17', time: '14:15', timeNote: 'rueda 14:45', zone: 'ZE', cat: 'Tipos', title: 'BCE: decisión de tipos y rueda de prensa', what: 'Reunión del 16-17 dic. Fuente: BCE.', url: 'https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html', result: 'Sube los tres tipos 25 puntos básicos a partir del 23/12: depósito 2,75% (2,50%), refinanciación principal 2,90% (2,65%) y préstamo marginal 3,15% (2,90%).' },
   { date: '2026-12-23', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'PCE e ingresos personales (noviembre)', what: 'El indicador de inflación que vigila la Fed. Fuente: BEA.', url: 'https://www.bea.gov/news/schedule' },
   { date: '2026-12-23', time: '14:30', zone: 'EE. UU.', cat: 'Actividad', title: 'PIB de EE. UU., tercera estimación (3T)', what: 'Fuente: BEA.', url: 'https://www.bea.gov/news/schedule' },
   { date: '2026-12-30', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC avance de España (diciembre)', what: 'Primera lectura del IPC del mes. Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/es/calenHTML.htm' },
