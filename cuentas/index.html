@@ -227,7 +227,13 @@ function qcHistHtml(c){
     var a=prev.productos[c.productId].tae,b=last.productos[c.productId].tae;
     var fmt=function(v){return Number(v).toFixed(2).replace('.',',')+'%';};
     var cls=b>a?'up':(b<a?'down':'flat'),flecha=b>a?'↑':(b<a?'↓':'=');
-    return '<div class="cuenta-hist">Evolución TAE: '+fmt(a)+' ('+qcMesCorto(prev.mes)+') <span class="'+cls+'">'+flecha+'</span> '+fmt(b)+' ('+qcMesCorto(last.mes)+')</div>';
+    var fechaFoto=String(last.actualizado||'');
+    var partesFoto=fechaFoto.split('/');
+    var fechaIso=partesFoto.length===3?partesFoto.reverse().join('-'):'';
+    var cuentaRevisada=c.tab==='con'&&fechaIso&&c.verifiedAt>fechaIso&&c.tae!=null&&Number(c.tae)!==Number(b);
+    var titulo=cuentaRevisada?'Fotos mensuales de TAE: ':'Evolución TAE: ';
+    var nota=cuentaRevisada?' Última foto: '+qcEsc(fechaFoto)+'. El tipo vigente se actualizó después.':'';
+    return '<div class="cuenta-hist">'+titulo+fmt(a)+' ('+qcMesCorto(prev.mes)+') <span class="'+cls+'">'+flecha+'</span> '+fmt(b)+' ('+qcMesCorto(last.mes)+')'+(cuentaRevisada?'.':'')+nota+'</div>';
   }catch(e){return '';}
 }
   var cuentasData = window.QF_CUENTAS_DATA || [];
