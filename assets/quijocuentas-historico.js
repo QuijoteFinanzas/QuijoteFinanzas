@@ -1,7 +1,7 @@
 /* Historico mensual de ofertas QuijoCuentas. Una entrada por mes, generada con
    scripts/snapshot-ofertas.py a partir de las fichas confirmadas de quijocuentas-data.js.
    Solo acumula hacia adelante: no contiene datos anteriores al primer snapshot.
-   Ultima escritura: 07/12/2026. */
+   Ultima escritura: 28/12/2026. */
 window.QF_CUENTAS_HISTORICO = {
   "meses": [
     {
@@ -611,7 +611,7 @@ window.QF_CUENTAS_HISTORICO = {
     },
     {
       "mes": "2026-12",
-      "actualizado": "07/12/2026",
+      "actualizado": "28/12/2026",
       "productos": {
         "ibercaja-cuenta-vamos": {
           "banco": "Ibercaja · Cuenta Vamos",
@@ -625,7 +625,7 @@ window.QF_CUENTAS_HISTORICO = {
           "banco": "Monzo · Hucha remunerada potenciada",
           "tab": "con",
           "tae": 4,
-          "verifiedAt": "2026-12-09",
+          "verifiedAt": "2026-12-15",
           "tin": 3.93,
           "limite": "Potenciada: 5.000 € de límite conjunto de principal entre las huchas potenciadas de la cuenta personal · estándar hasta 100.000 €",
           "duracion": "4,00% TAE fijo durante 12 meses · el plazo empieza al abrir la primera hucha potenciada, aunque esté vacía, y no se reinicia al abrir otra"
@@ -654,15 +654,16 @@ window.QF_CUENTAS_HISTORICO = {
           "verifiedAt": "2026-12-02",
           "tin": 4.0,
           "limite": "4,07% TAE hasta 20.000 € · nuevos clientes",
-          "duracion": "Hasta el 01/03/2027 (intereses diarios, pago mensual) · después, el tipo del BCE vigente (hoy 2,50% TIN / 2,53% TAE)"
+          "duracion": "Hasta el 01/03/2027 (intereses diarios, pago mensual) · después, el tipo del BCE vigente (2,75% TIN / 2,78% TAE a 24/12/2026)"
         },
         "bankinter-cuenta-digital": {
           "banco": "Bankinter · Cuenta Digital",
           "tab": "con",
           "tae": 3.0,
-          "verifiedAt": "2026-12-01",
-          "limite": "Sin límite de saldo",
-          "duracion": "3,00% TAE garantizado durante 1 año (hasta el 16/12/2027) · intereses mes a mes"
+          "verifiedAt": "2026-12-17",
+          "tin": 2.96,
+          "limite": "Sin máximo remunerado",
+          "duracion": "Altas elegibles del 17/12/2026 al 13/01/2027, ambos incluidos · 3,00% TAE / 2,96% TIN hasta el 13/01/2028 inclusive"
         },
         "banco-sabadell-cuenta-online": {
           "banco": "Banco Sabadell · Cuenta Online",
@@ -684,9 +685,9 @@ window.QF_CUENTAS_HISTORICO = {
           "banco": "Cetelem · Cuenta Ahorro",
           "tab": "con",
           "tae": 2.49,
-          "verifiedAt": "2026-12-03",
+          "verifiedAt": "2026-12-15",
           "limite": "Sin mínimo ni máximo",
-          "duracion": "3% TIN los 3 primeros meses · después 2,28% TIN (2,49% TAE en el ejemplo anual oficial)"
+          "duracion": "Altas y activación: 15/12/2026–24/02/2027, ambos incluidos. 3% TIN durante tres meses naturales; después, tipo vigente."
         },
         "pibank-cuenta-remunerada": {
           "banco": "Pibank · Cuenta Remunerada",
@@ -707,11 +708,11 @@ window.QF_CUENTAS_HISTORICO = {
         "indexa-capital-a-g": {
           "banco": "Indexa Capital / A&G",
           "tab": "con",
-          "tae": 2,
-          "verifiedAt": "2026-12-02",
-          "tin": 2,
-          "limite": "Desde 10.000 € hasta 450.000 €",
-          "duracion": "2,00% TAE / TIN variable · intereses trimestrales"
+          "tae": 2.25,
+          "verifiedAt": "2026-12-23",
+          "tin": 2.25,
+          "limite": "Apertura desde 5.000 € · máximo 450.000 €",
+          "duracion": "2,25 % TAE/TIN variable desde el 23/12/2026 · intereses trimestrales. Retiradas parciales desde 50 €, dejando al menos 5.000 €."
         },
         "wizink-cuenta-de-ahorro": {
           "banco": "Wizink · Cuenta de Ahorro",
@@ -777,11 +778,11 @@ window.QF_CUENTAS_HISTORICO = {
         "b100-cuenta-health": {
           "banco": "B100 · Cuenta Health",
           "tab": "con",
-          "tae": 3.15,
-          "verifiedAt": "2026-11-09",
-          "tin": 3.106,
+          "tae": 3.4,
+          "verifiedAt": "2026-12-23",
+          "tin": 3.349,
           "limite": "Hasta 50.000 €",
-          "duracion": "Liquidación mensual · máximo 50.000 €"
+          "duracion": "3,40 % TAE (3,349 % TIN) con al menos 8 compras y 200 € de gasto el mes anterior a la liquidación; si no, 2,85 % TAE (2,814 % TIN)."
         },
         "cajamar-cuenta-online": {
           "banco": "Cajamar · Cuenta Online",
@@ -845,18 +846,18 @@ window.QF_CUENTAS_HISTORICO = {
         "renault-bank-dep-sitos-t": {
           "banco": "Renault Bank · Depósitos Tú+",
           "tab": "dep-sin",
-          "tae": 3.65,
-          "verifiedAt": "2026-12-03",
+          "tae": 3.85,
+          "verifiedAt": "2026-12-28",
           "limite": "500 € – 1.000.000 €",
-          "duracion": "3,34% 12 m · 3,55% 24 m · 3,65% 36 m"
+          "duracion": "3,34% 12 m · 3,55% 24 m · 3,65% 36 m · 3,75% 48 m · 3,85% 60 m"
         },
         "hoistspar-dep-sitos": {
           "banco": "HoistSpar · Depósitos",
           "tab": "dep-sin",
-          "tae": 3.71,
-          "verifiedAt": "2026-12-07",
+          "tae": 3.8,
+          "verifiedAt": "2026-12-15",
           "limite": "1 € – 90.000 € por cliente",
-          "duracion": "3,17% 3 m · 3,50% 6 m · 3,71% 12 m · 3,70% 24 m"
+          "duracion": "3,17% TAE a 3 m · 3,50% a 6 m · 3,80% a 12 m · 3,77% a 24 m"
         },
         "volkswagen-bank-dep-sito": {
           "banco": "Volkswagen Bank · Depósito",
@@ -869,11 +870,11 @@ window.QF_CUENTAS_HISTORICO = {
         "cetelem-dep-sitos": {
           "banco": "Cetelem · Depósitos",
           "tab": "dep-sin",
-          "tae": 3.25,
-          "verifiedAt": "2026-12-01",
-          "tin": 3.23,
+          "tae": 3.5,
+          "verifiedAt": "2026-12-28",
+          "tin": 3.46,
           "limite": "1 € – 250.000 €",
-          "duracion": "3 m 2,70% TAE · 6 m 2,90% · 12 m 3,10% · 24 m 3,25%"
+          "duracion": "3 m 2,70% TAE · 6 m 2,90% · 12 m 3,10% · 24 m 3,50%"
         },
         "pibank-dep-sito": {
           "banco": "Pibank · Depósito",
@@ -921,7 +922,7 @@ window.QF_CUENTAS_HISTORICO = {
           "banco": "MyInvestor · Depósito Premium",
           "tab": "dep-con",
           "tae": 3.5,
-          "verifiedAt": "2026-12-01",
+          "verifiedAt": "2026-12-28",
           "limite": "1.000 € – 25.000 €",
           "duracion": "12 meses · 3,50% TAE · exige suscripción Premium 7,99 €/mes · intereses al vencimiento"
         },
@@ -933,19 +934,20 @@ window.QF_CUENTAS_HISTORICO = {
           "limite": "Desde 1 € · sin máximo · dinero nuevo",
           "duracion": "6 meses · 2,75% TAE sin ingresos"
         },
-        "self-bank-dep-sito-3-meses": {
-          "banco": "Self Bank · Depósito 3 meses",
+        "self-bank-dep-sito-12-meses": {
+          "banco": "Self Bank · Depósito 12 meses",
           "tab": "dep-sin",
-          "tae": 3.05,
-          "verifiedAt": "2026-12-01",
+          "tae": 3.15,
+          "verifiedAt": "2026-12-28",
+          "tin": 3.11,
           "limite": "6.000 € – 1.000.000 € · dinero nuevo",
-          "duracion": "3 meses · 3,0155% TIN"
+          "duracion": "12 meses · 3,11% TIN · intereses trimestrales"
         },
         "myinvestor-dep-sito-12-meses": {
           "banco": "MyInvestor · Depósito 12 meses",
           "tab": "dep-sin",
           "tae": 3,
-          "verifiedAt": "2026-12-01",
+          "verifiedAt": "2026-12-28",
           "limite": "10.000 € – 100.000 €",
           "duracion": "12 meses · 3,00% TAE"
         },
@@ -1047,11 +1049,11 @@ window.QF_CUENTAS_HISTORICO = {
         "b100-cuenta-save": {
           "banco": "B100 · Cuenta Save",
           "tab": "con",
-          "tae": 2.75,
-          "verifiedAt": "2026-11-09",
-          "tin": 2.717,
-          "limite": "Máximo remunerado 100.000 € hasta 30/06/2027",
-          "duracion": "Tipo garantizado hasta 31/12/2026 · intereses mensuales"
+          "tae": 3,
+          "verifiedAt": "2026-12-23",
+          "tin": 2.96,
+          "limite": "Hasta 100.000 € · fecha del límite pendiente de confirmar",
+          "duracion": "3,00 % TAE (2,96 % TIN) para nuevos clientes, garantizado hasta el 19/03/2027. Intereses mensuales."
         },
         "bankinter-cuenta-inteligente-digital": {
           "banco": "Bankinter · Cuenta Inteligente Digital",
@@ -1099,13 +1101,13 @@ window.QF_CUENTAS_HISTORICO = {
           "duracion": "Liquidación mensual"
         },
         "ing-cuenta-naranja-con-ingresos": {
-          "banco": "ING · Cuenta NARANJA con ingresos",
+          "banco": "ING · Cuenta NARANJA (Go)",
           "tab": "con",
           "tae": 1,
-          "verifiedAt": "2026-11-09",
+          "verifiedAt": "2026-12-15",
           "tin": 0.995,
-          "limite": "Consultar importe en fuente oficial",
-          "duracion": "Tipo variable; frecuencia de abono pendiente"
+          "limite": "Sin tramo máximo en el ejemplo oficial de Go",
+          "duracion": "1,00% TAE en NARANJA con Go activo, antes de la posible cuota del plan; intereses mensuales."
         },
         "volkswagen-bank-cuenta-alta-remuneraci-n": {
           "banco": "Volkswagen Bank · Cuenta Alta Remuneración",
@@ -1162,7 +1164,7 @@ window.QF_CUENTAS_HISTORICO = {
           "banco": "MyInvestor · Depósito con cartera",
           "tab": "dep-con",
           "tae": 3.1,
-          "verifiedAt": "2026-12-01",
+          "verifiedAt": "2026-12-28",
           "limite": "10.000–100.000 €",
           "duracion": "12 meses"
         },
@@ -1170,7 +1172,7 @@ window.QF_CUENTAS_HISTORICO = {
           "banco": "Cajamar · Depósito Nueva Pensión",
           "tab": "dep-con",
           "tae": 3.03,
-          "verifiedAt": "2026-11-16",
+          "verifiedAt": "2026-12-28",
           "limite": "6.000–50.000 €",
           "duracion": "12 meses"
         },
@@ -1184,7 +1186,34 @@ window.QF_CUENTAS_HISTORICO = {
           "banco": "Deutsche Bank · Cuenta Más DB",
           "tab": "nomina",
           "tae": null,
-          "verifiedAt": "2026-11-09"
+          "verifiedAt": "2026-12-15"
+        },
+        "ing-cuenta-naranja-more": {
+          "banco": "ING · Cuenta NARANJA (More)",
+          "tab": "con",
+          "tae": 1.5,
+          "verifiedAt": "2026-12-15",
+          "tin": 1.49,
+          "limite": "Primeros 50.000 € en una sola Cuenta NARANJA",
+          "duracion": "8,99 €/mes por el plan · tipo superior hasta 50.000 € en una sola NARANJA"
+        },
+        "ing-cuenta-naranja-extra": {
+          "banco": "ING · Cuenta NARANJA (Extra)",
+          "tab": "con",
+          "tae": 2,
+          "verifiedAt": "2026-12-15",
+          "tin": 1.982,
+          "limite": "Primeros 50.000 € en una sola Cuenta NARANJA",
+          "duracion": "17,99 €/mes por el plan · tipo superior hasta 50.000 € en una sola NARANJA"
+        },
+        "deutsche-bank-cuenta-ahorro-mas-db": {
+          "banco": "Deutsche Bank · Cuenta Ahorro Más DB",
+          "tab": "con",
+          "tae": 2.02,
+          "verifiedAt": "2026-12-15",
+          "tin": 2,
+          "limite": "10.000–300.000 € de saldo al cierre del día, ambos incluidos",
+          "duracion": "Altas hasta 10/01/2027 inclusive · remunera solo si el saldo diario está dentro de 10.000–300.000 €."
         }
       }
     }
