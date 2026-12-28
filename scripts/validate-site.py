@@ -288,9 +288,10 @@ def check_quijocuentas() -> None:
         if 'QF_CUENTAS_SELECT' not in (ROOT/page).read_text(encoding='utf-8'):
             err(f"QuijoCuentas: selección de vigencia no compartida en {page}")
     # The referral section is out of scope for this editorial change.
+    # 28/12/2026: hash updated once, for the logo change only (12 tarjetas de referidos pasan de favicons de Google a /assets/logos/<dominio>.png). Cualquier otro cambio en la sección debe volver a revisarse a mano.
     import hashlib
     referral = re.search('<section[^>]*id="referidos"[\\s\\S]*?</section>', (ROOT/'index.html').read_text(encoding='utf-8'))
-    if not referral or hashlib.sha256(referral[0].encode()).hexdigest() != '66271665c19897bbd1cac8a6312ddef8c4e99a677baac62cf3f897f975749566':
+    if not referral or hashlib.sha256(referral[0].encode()).hexdigest() != 'f648799b69086fc2d84d021874f3ac1a2a2c7466424e3513c8f9b38122320eb1':
         err("QuijoCuentas: la sección de referidos ha cambiado; requiere revisión explícita")
 
 
