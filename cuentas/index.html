@@ -157,7 +157,7 @@ html[data-theme="dark"] .qcpdf-form button{background:#d7b85d;border-color:#d7b8
 
 <details class="cuentas-changelog">
     <summary>
-      <span class="cuentas-changelog-title"><span>Qué ha cambiado en noviembre</span></span>
+      <span class="cuentas-changelog-title"><span id="qc-changelog-mes">Qué ha cambiado en diciembre</span></span>
       <span class="cuentas-changelog-action"><span>Ver cambios</span></span>
     </summary>
     <div class="cuentas-changelog-body">
@@ -392,6 +392,7 @@ function qcHistHtml(c){
 document.addEventListener('DOMContentLoaded',function(){
   var d=window.QF_CUENTAS_UPDATED;if(d){var e=document.getElementById('qc-updated');if(e)e.textContent='Actualizado el '+d;}
   var mesAno=qcMesAno();var b=document.getElementById('qc-mes');if(b&&mesAno)b.textContent='Comparativa de '+mesAno;
+  var cl=document.getElementById('qc-changelog-mes');if(cl){var mm=(window.QF_CUENTAS_UPDATED||'').match(/(\d{2})\/(\d{2})\/(\d{4})/);if(mm)cl.textContent='Qué ha cambiado en '+QC_MESES[parseInt(mm[2],10)-1];}
   if(mesAno&&!/ \u00b7 /.test(document.title))document.title=document.title.replace(' | QuijoteFinanzas',' \u00b7 '+mesAno+' | QuijoteFinanzas');
   if(window.bindCuentasTabs)bindCuentasTabs();if(window.renderCuentas)window.renderCuentas();
   var v=null;try{v=localStorage.getItem('cookie_consent')}catch(e){}
