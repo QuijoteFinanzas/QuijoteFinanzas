@@ -1,6 +1,6 @@
 // Calendario económico QuijoteFinanzas · fuentes oficiales verificadas
 // Horas: hora de Madrid (CET, invierno). Revisar DST en la revisión de primavera.
-window.QF_CAL_META = { reviewed: '23 dic 2026', nextReview: 'semana del 28 dic 2026' };
+window.QF_CAL_META = { reviewed: '28 dic 2026', nextReview: 'semana del 25 ene 2027' };
 window.QF_CAL = [
   // ── Noviembre 2026 ─────────────────────────────────────────────
   { date: '2026-11-02', time: '16:00', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM manufacturero (octubre)', what: 'Fuente: ISM.', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/', result: '55,5 puntos (54,5 en septiembre): 10 meses seguidos en expansión.' },
@@ -44,4 +44,14 @@ window.QF_CAL = [
   { date: '2027-01-28', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'PCE e ingresos personales (diciembre)', what: 'El indicador de inflación que vigila la Fed. Fuente: BEA.', url: 'https://www.bea.gov/news/schedule/next-year' },
   { date: '2027-01-28', time: '14:30', zone: 'EE. UU.', cat: 'Actividad', title: 'PIB de EE. UU., primera estimación (4T)', what: 'Primera estimación del cuarto trimestre de 2026. Fuente: BEA.', url: 'https://www.bea.gov/news/schedule/next-year' },
   { date: '2027-01-29', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC avance de España (enero)', what: 'Primera lectura del IPC del mes. Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/en/calenHTML.htm?q=2027' },
+  // ── Febrero 2027 ────────────────────────────────────────────────
+  { date: '2027-02-01', time: '16:00', timeNote: '1.er día hábil', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM manufacturero (enero)', what: 'Fecha según la regla oficial del ISM (primer día hábil del mes).', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/' },
+  { date: '2027-02-03', time: '16:00', timeNote: '3.er día hábil', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM servicios (enero)', what: 'Fecha según la regla oficial del ISM (tercer día hábil del mes).', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/' },
+  { date: '2027-02-04', time: '14:15', timeNote: 'rueda 14:45', zone: 'ZE', cat: 'Tipos', title: 'BCE: decisión de tipos y rueda de prensa', what: 'Reunión del 3-4 feb. Fuente: BCE.', url: 'https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html' },
+  { date: '2027-02-05', time: '14:30', zone: 'EE. UU.', cat: 'Empleo', title: 'Nóminas no agrícolas y tasa de paro (enero)', what: 'Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/empsit.htm' },
+  { date: '2027-02-11', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'IPC de EE. UU. (enero)', what: 'Fuente: BLS.', url: 'https://www.bls.gov/schedule/news_release/cpi.htm' },
+  { date: '2027-02-12', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC de España, dato final (enero)', what: 'Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/en/calenHTML.htm?q=2027' },
+  { date: '2027-02-25', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'PCE e ingresos personales (enero)', what: 'El indicador de inflación que vigila la Fed. Fuente: BEA.', url: 'https://www.bea.gov/news/schedule/next-year' },
+  { date: '2027-02-25', time: '14:30', zone: 'EE. UU.', cat: 'Actividad', title: 'PIB de EE. UU., segunda estimación (4T)', what: 'Segunda estimación del cuarto trimestre de 2026. Fuente: BEA.', url: 'https://www.bea.gov/news/schedule/next-year' },
+  { date: '2027-02-26', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC avance de España (febrero)', what: 'Primera lectura del IPC del mes. Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/en/calenHTML.htm?q=2027' },
 ];
