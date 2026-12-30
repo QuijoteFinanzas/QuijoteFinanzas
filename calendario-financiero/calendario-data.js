@@ -1,6 +1,6 @@
 // Calendario económico QuijoteFinanzas · fuentes oficiales verificadas
 // Horas: hora de Madrid (CET, invierno). Revisar DST en la revisión de primavera.
-window.QF_CAL_META = { reviewed: '28 dic 2026', nextReview: 'semana del 25 ene 2027' };
+window.QF_CAL_META = { reviewed: '30 dic 2026', nextReview: 'semana del 25 ene 2027' };
 window.QF_CAL = [
   // ── Noviembre 2026 ─────────────────────────────────────────────
   { date: '2026-11-02', time: '16:00', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM manufacturero (octubre)', what: 'Fuente: ISM.', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/ism-pmi-reports/pmi/october/', result: '55,5 puntos (54,5 en septiembre): 10 meses seguidos en expansión.' },
@@ -29,7 +29,7 @@ window.QF_CAL = [
   { date: '2026-12-17', time: '14:15', timeNote: 'rueda 14:45', zone: 'ZE', cat: 'Tipos', title: 'BCE: decisión de tipos y rueda de prensa', what: 'Reunión del 16-17 dic. Fuente: BCE.', url: 'https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html', result: 'Sube los tres tipos 25 puntos básicos a partir del 23/12: depósito 2,75% (2,50%), refinanciación principal 2,90% (2,65%) y préstamo marginal 3,15% (2,90%).' },
   { date: '2026-12-23', time: '14:30', zone: 'EE. UU.', cat: 'Inflación', title: 'PCE e ingresos personales (noviembre)', what: 'El indicador de inflación que vigila la Fed. Fuente: BEA.', url: 'https://www.bea.gov/news/schedule', result: 'Precios PCE: +3,8% interanual; subyacente +3,4%. Mensual: +0,1% general y +0,2% subyacente (+0,3% ambos en octubre). Ingresos personales: +0,3% mensual (+0,8% en octubre).' },
   { date: '2026-12-23', time: '14:30', zone: 'EE. UU.', cat: 'Actividad', title: 'PIB de EE. UU., tercera estimación (3T)', what: 'Fuente: BEA.', url: 'https://www.bea.gov/news/schedule', result: 'Tercera estimación: PIB real +4,3% a tasa trimestral anualizada, sin cambio respecto a la segunda estimación (+2,2% en el 2T).' },
-  { date: '2026-12-30', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC avance de España (diciembre)', what: 'Primera lectura del IPC del mes. Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/es/calenHTML.htm' },
+  { date: '2026-12-30', time: '—', zone: 'ES', cat: 'Inflación', title: 'IPC avance de España (diciembre)', what: 'Primera lectura del IPC del mes. Fuente: INE.', url: 'https://www.ine.es/dynt3/Calendario/es/calenHTML.htm', result: 'Avance: 3,5% interanual (4,0% en noviembre); subyacente 2,6% (2,6% en noviembre). Mensual -0,2%.' },
   // ── Enero 2027 ─────────────────────────────────────────────────
   { date: '2027-01-04', time: '16:00', timeNote: '1.er día hábil', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM manufacturero (diciembre)', what: 'Fecha según la regla oficial del ISM (primer día hábil del mes).', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/' },
   { date: '2027-01-06', time: '16:00', timeNote: '3.er día hábil', zone: 'EE. UU.', cat: 'Actividad', title: 'ISM servicios (diciembre)', what: 'Fecha según la regla oficial del ISM (tercer día hábil del mes).', url: 'https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/' },
