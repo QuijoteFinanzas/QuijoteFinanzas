@@ -1650,7 +1650,7 @@ html[data-theme="dark"] #calculadoras .calc-seo-link{color:#9fb2c4}
 html[data-theme="dark"] #calculadoras .calc-seo-link:hover{color:#d7b457}
 @media(max-width:520px){#calculadoras .calc-seo-link{font-size:11px;padding-left:1px;padding-right:1px}}
 </style>
-<script defer src="/assets/quijocuentas-data.js?v=20261209a"></script>
+<script defer src="/assets/quijocuentas-data.js?v=20261230a"></script>
 <style>
 /* Accesibilidad (tanda 1): contraste AA en tema claro, foco visible, enlace de salto y movimiento reducido */
 :root{--focus-ring:#8b6a15}
@@ -2561,12 +2561,12 @@ html.qf-rv-on .qf-rv.qf-in{opacity:1;transform:none}
       <button class="cat-btn" data-cat="otros">Otros</button>
     </div>
     <div class="referidos-list" id="refList">
-      <a class="ref-card" href="https://www.bankinter.com/banca/es/nav/promo-clientes-bankinter-familia-100-landing" data-cat="banco" target="_blank" rel="nofollow noopener noreferrer"><span class="ref-cat-badge banco">Banco</span>
+      <div class="ref-card ref-card-nolink" data-cat="banco"><span class="ref-cat-badge banco">Banco</span>
         <div class="ref-logo-box" aria-hidden="true"><img loading="lazy" src="/assets/logos/bankinter.com.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><span class="ref-logo-fallback">B</span></div>
-        <div class="ref-info"><h3>Bankinter</h3><p>Promo &laquo;Bankinter en familia&raquo;: solo para familiares (padres, hijos mayores de edad, hermanos, abuelos o pareja) de clientes seleccionados</p><p class="ref-meta">Requiere una invitaci&oacute;n personal de un cliente de Bankinter; aqu&iacute; no publicamos c&oacute;digos</p><span class="ref-cta" aria-hidden="true">Ver condiciones</span></div>
-        <!-- Fuente: https://www.bankinter.com/banca/es/nav/promo-clientes-bankinter-familia-100-landing (consultado 01/12/2026): invitaci&oacute;n personal para familiares o pareja elegibles. Sin c&oacute;digo ni enlace personal en el HTML p&uacute;blico. -->
-        <span class="ref-bonus">Condiciones</span>
-      </a>
+        <div class="ref-info"><h3>Bankinter</h3><p>Promo &laquo;Bankinter en familia&raquo;: solo para familiares (padres, hijos mayores de edad, hermanos, abuelos o pareja) de clientes seleccionados</p><p class="ref-meta">Requiere una invitaci&oacute;n personal de un cliente de Bankinter; aqu&iacute; no publicamos c&oacute;digos. La campa&ntilde;a que enlaz&aacute;bamos cerr&oacute; el 30/06/2025, as&iacute; que ya no lleva enlace</p><span class="ref-cta" aria-hidden="true">Sin enlace</span></div>
+        <!-- Fuente: https://www.bankinter.com/banca/es/nav/promo-clientes-bankinter-familia-100-landing (consultado 30/12/2026): la propia p&aacute;gina indica &laquo;Oferta v&aacute;lida hasta el 30/06/2025 o hasta 5.000 nuevas cuentas&raquo;. Se retira el enlace a la campa&ntilde;a cerrada; sin c&oacute;digo ni enlace personal en el HTML p&uacute;blico. -->
+        <span class="ref-bonus">Sin enlace</span>
+      </div>
       <a class="ref-card" href="https://esim.holafly.com/?sref_id=n9w1mer&utm_campaign=referral_program&utm_source=loyalty" data-cat="otros" target="_blank" rel="nofollow sponsored noopener noreferrer"><span class="ref-cat-badge otros">Otros</span>
         <div class="ref-logo-box" aria-hidden="true"><img loading="lazy" src="/assets/logos/holafly.com.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><span class="ref-logo-fallback">H</span></div>
         <div class="ref-info"><h3>Holafly</h3><p>eSIM para viajar sin preocuparte por el roaming</p><p class="ref-meta">Compatible con la mayor&iacute;a de smartphones modernos</p><span class="ref-cta" aria-hidden="true">Abrir con el enlace</span></div>
@@ -2989,7 +2989,7 @@ setTimeout(function(){els.forEach(function(el){el.classList.add('qf-in')})},6000
       <div class="field-group">
         <div class="field"><label for="hip-precio">Precio de la vivienda (&euro;)</label><input type="number" id="hip-precio" value="200000" min="0"></div>
         <div class="field"><label for="hip-entrada">Entrada aplicada al precio, sin gastos (&euro;)</label><input type="number" id="hip-entrada" value="40000" min="0"></div>
-        <div class="field"><label for="hip-tipo">Tipo de inter&eacute;s anual (%)</label><input type="number" id="hip-tipo" value="3.5" step="0.1" min="0" max="20"></div>
+        <div class="field"><label for="hip-tipo">Tipo de inter&eacute;s nominal anual (TIN, %)</label><input type="number" id="hip-tipo" value="3.5" step="0.1" min="0" max="20"><span style="font-size:11px;color:var(--muted)">Introduce el TIN, no la TAE</span></div>
         <div class="field"><label for="hip-plazo">Plazo (a&ntilde;os)</label><input type="number" id="hip-plazo" value="30" min="1" max="40"></div>
         <button class="calc-btn" data-run="hipoteca">Calcular &rarr;</button>
       </div>
@@ -3739,11 +3739,11 @@ document.addEventListener('DOMContentLoaded', function(){
       },
       'comparador': {
         title: 'Para comparar mejor',
-        text: 'Cuando compares opciones, intenta no quedarte solo en la rentabilidad: revisa también liquidez, fiscalidad y condiciones.',
+        text: 'Además del bruto, pesa el neto que te queda, los bonus y beneficios y lo que te cuesta el desplazamiento. Compara el neto de cada oferta y el coste real para la empresa antes de decidir.',
         links: [
-          {type:'section', section:'cuentas', label:'QuijoCuentas →'},
-          {type:'calc', calc:'deposito', label:'Depósito a plazo fijo →'},
-          {type:'section', section:'glosario', label:'QuijoGlosario →'}
+          {type:'calc', calc:'salario', label:'Salario neto →'},
+          {type:'calc', calc:'coste', label:'Coste empresa →'},
+          {type:'calc', calc:'irpf', label:'IRPF →'}
         ]
       },
       'coste': {
