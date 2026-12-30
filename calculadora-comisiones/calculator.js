@@ -53,6 +53,5 @@ if($('real-badge'))$('real-badge').hidden=!(inf>0);
 $('unit-note').textContent=inf>0?'Importes en euros de hoy, con inflación constante del '+pct(inf*100)+' anual.':'Importes en euros futuros.';
 }
 let chartResizeTimer;window.addEventListener('resize',()=>{clearTimeout(chartResizeTimer);chartResizeTimer=setTimeout(update,120)});
-$('form').addEventListener('submit',e=>e.preventDefault());ids.forEach(id=>$(id).addEventListener('input',update));$('infl-check').addEventListener('change',update);$('infl-val').addEventListener('input',update);$('reset').addEventListener('click',()=>{[10000,200,30,7,1].forEach((v,i)=>$(ids[i]).value=v);$('infl-check').checked=false;$('infl-val').value='3.0';update()});$('theme').addEventListener('click',()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark'});update();
+$('form').addEventListener('submit',e=>e.preventDefault());ids.forEach(id=>$(id).addEventListener('input',update));$('infl-check').addEventListener('change',update);$('infl-val').addEventListener('input',update);$('reset').addEventListener('click',()=>{[10000,200,30,7,1].forEach((v,i)=>$(ids[i]).value=v);$('infl-check').checked=false;$('infl-val').value='3.0';update()});const th=$('theme');if(th)th.addEventListener('click',()=>{document.documentElement.dataset.theme=document.documentElement.dataset.theme==='dark'?'light':'dark'});update();
 })();
-
