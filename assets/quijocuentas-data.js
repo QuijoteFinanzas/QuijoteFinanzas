@@ -1,6 +1,5 @@
-/* QuijoCuentas: datos revisados el 07/12/2026. Estado por oferta; no todos los pendientes son ofertas vigentes.
-   Dinero nuevo solo es requisito de acceso; no equivale a vinculación.
-   expiresOn: último día de contratación, inclusivo. */
+/* QuijoCuentas: propuesta de revision del 01/01/2027 (sin desplegar).
+   Cambios aplicados solo en esta copia de previsualizacion. */
 window.QF_CUENTAS_DATA = [
   {
     "tab": "con",
@@ -15,12 +14,12 @@ window.QF_CUENTAS_DATA = [
     "fgdClass": "fgd-es",
     "pro": "Apertura 100 % online",
     "con": "Exige ingresos recurrentes de al menos 600 €/mes, 6 recibos domiciliados y 6 usos de tarjeta por semestre",
-    "extra": "Altas hasta el 31/12/2026 · para quien lleve al menos 6 meses sin ser titular en Ibercaja · verificado el 19/11/2026 en la web oficial",
-    "expiresOn": "2026-12-31",
+    "extra": "para quien lleve al menos 6 meses sin ser titular en Ibercaja · verificado el 19/11/2026 en la web oficial. La web oficial no publica fecha de fin de la campaña (verificado el 01/01/2027).",
+    "expiresOn": null,
     "url": "https://www.ibercaja.es/particulares/cuentas-tarjetas/cuentas/cuenta-vamos/",
     "status": "confirmado",
-    "verifiedAt": "2026-11-19",
-    "reviewedAt": "2026-11-19",
+    "verifiedAt": "2027-01-01",
+    "reviewedAt": "2027-01-01",
     "productId": "ibercaja-cuenta-vamos",
     "id": "con-ibercaja-cuenta-vamos",
     "sourceUrl": "https://www.ibercaja.es/particulares/cuentas-tarjetas/cuentas/cuenta-vamos/",
@@ -32,19 +31,19 @@ window.QF_CUENTAS_DATA = [
     "banco": "Monzo · Hucha remunerada potenciada",
     "logoDomain": "monzo.com",
     "logo": "/assets/logos/monzo.com.png",
-    "tae": 4,
+    "tae": 5,
     "limite": "Potenciada: 5.000 € de límite conjunto de principal entre las huchas potenciadas de la cuenta personal, más 5.000 € adicionales en las de la Cuenta Compartida (compartidos entre los dos titulares) · estándar hasta 100.000 €",
-    "duracion": "4,00% TAE fijo durante 12 meses · el plazo empieza al abrir la primera hucha potenciada, aunque esté vacía, y no se reinicia al abrir otra",
+    "duracion": "5,00% TAE fijo durante 12 meses · el plazo empieza al abrir la primera hucha potenciada, aunque esté vacía, y no se reinicia al abrir otra",
     "fgd": "Irlanda",
     "pro": "Sin comisiones, nómina, recibos ni compras obligatorias; disponibilidad instantánea",
     "con": "La potenciada no admite más de 5.000 €; para más saldo, hucha estándar aparte al 2,50% TAE / 2,47% TIN",
-    "extra": "4,00% TAE / 3,93% TIN fijo 12 meses; intereses mensuales. Al terminar los 12 meses, el saldo pasa a una hucha estándar al tipo vigente en ese momento. Altas de la hucha potenciada antes del 31/12/2026; los 12 meses de cada cliente empiezan al abrir su primera hucha potenciada. Requiere cuenta corriente Monzo al 0% TAE. Contratación abierta, verificación documental sin alta real.",
-    "expiresOn": "2026-12-30",
+    "extra": "5,00% TAE / 4,89% TIN: incremento fijo del 2,42% sobre el TIN base (2,47%) durante 12 meses; intereses mensuales. Al terminar los 12 meses, el saldo pasa a una hucha estándar al 2,50% TAE / 2,47% TIN. Requiere cuenta corriente Monzo al 0% TAE. La web oficial no publica fecha de fin de la promoción (verificado el 01/01/2027).",
+    "expiresOn": null,
     "url": "https://monzo.com/es/ahorros/huchas-remuneradas",
     "status": "confirmado",
-    "verifiedAt": "2026-12-30",
-    "reviewedAt": "2026-12-30",
-    "tin": 3.93,
+    "verifiedAt": "2027-01-01",
+    "reviewedAt": "2027-01-01",
+    "tin": 4.89,
     "productId": "monzo-hucha-remunerada-potenciada",
     "id": "con-monzo-hucha-remunerada-potenciada",
     "sourceUrl": "https://monzo.com/es/ahorros/huchas-remuneradas",
@@ -107,7 +106,7 @@ window.QF_CUENTAS_DATA = [
     "logo": "/assets/logos/traderepublic.com.png",
     "tae": 4.07,
     "limite": "4,07% TAE hasta 20.000 € · nuevos clientes",
-    "duracion": "Hasta el 01/03/2027 (intereses diarios, pago mensual) · después, el tipo del BCE vigente (2,75% TIN / 2,78% TAE a 24/12/2026)",
+    "duracion": "Hasta el 01/03/2027 (intereses diarios, pago mensual) · después, el tipo del BCE vigente (2,75% TIN / 2,79% TAE a 01/01/2027)",
     "fgd": "Según asignación",
     "fgdClass": "fgd-de",
     "pro": "Liquidez total, IBAN español y sin nómina ni permanencia",
@@ -115,12 +114,12 @@ window.QF_CUENTAS_DATA = [
     "extra": "Oferta promocional para nuevos clientes: 4,07% TAE (4% TIN) sobre efectivo de hasta 20.000 €, hasta el 01/03/2027. Después se aplica el tipo del BCE vigente; la TAE del ejemplo supone que el BCE no varía. Ejemplo oficial publicado antes del cambio del tipo del BCE: 20.000 € con alta el 12/11/2026 generarían 590,42 € al año. El saldo que supere los 20.000 € se remunera al tipo base variable.",
     "url": "https://traderepublic.com/es-es/interes",
     "status": "confirmado",
-    "verifiedAt": "2026-12-02",
+    "verifiedAt": "2027-01-01",
     "productId": "trade-republic-cuenta",
     "id": "con-trade-republic-cuenta",
     "sourceUrl": "https://traderepublic.com/es-es/interes",
     "rankingEligible": true,
-    "tin": 4.0,
+    "tin": 4,
     "expiresOn": "2027-03-01",
     "reviewedAt": "2026-12-24"
   },
@@ -130,7 +129,7 @@ window.QF_CUENTAS_DATA = [
     "banco": "Bankinter · Cuenta Digital",
     "logoDomain": "bankinter.com",
     "logo": "/assets/logos/bankinter.com.png",
-    "tae": 3.0,
+    "tae": 3,
     "limite": "Sin máximo remunerado",
     "duracion": "Altas elegibles del 17/12/2026 al 13/01/2027, ambos incluidos · 3,00% TAE / 2,96% TIN hasta el 13/01/2028 inclusive",
     "fgd": "España",
@@ -159,7 +158,7 @@ window.QF_CUENTAS_DATA = [
     "banco": "Banco Sabadell · Cuenta Online",
     "logoDomain": "bancsabadell.com",
     "logo": "/assets/logos/bancsabadell.com.png",
-    "tae": 3.0,
+    "tae": 3,
     "limite": "3,00% TAE hasta 50.000 €",
     "duracion": "3,00% TAE durante 12 meses sobre el saldo conjunto de Cuenta Online y Cuenta Ahorro vinculada · después, las condiciones vigentes de la cuenta (hoy 1% TIN hasta 20.000 €)",
     "fgd": "España",
@@ -377,12 +376,12 @@ window.QF_CUENTAS_DATA = [
     "url": "https://traderepublic.com/es-es/interes",
     "status": "pendiente",
     "verifiedAt": "2026-11-07",
-    "pendingReason": "Revisada el 02/12/2026: la página oficial mantiene la oferta de nuevos clientes (4,07% TAE hasta 20.000 € hasta el 01/03/2027, en «con condiciones») y solo acredita el tipo del BCE que se aplica tras esa promoción (2,75% TIN / 2,78% TAE según la fuente del 24/12/2026); sigue sin acreditar el tipo base para el resto de clientes.",
+    "pendingReason": "Revisada el 01/01/2027: la página oficial mantiene la oferta de nuevos clientes (4,07% TAE hasta 20.000 € hasta el 01/03/2027, en «con condiciones») y solo acredita el tipo del BCE que se aplica tras esa promoción (2,75% TIN / 2,79% TAE); sigue sin acreditar el tipo base para el resto de clientes.",
     "productId": "trade-republic-cuenta-de-efectivo",
     "id": "sin-trade-republic-cuenta-de-efectivo",
     "sourceUrl": "https://traderepublic.com/es-es/interes",
     "rankingEligible": false,
-    "reviewedAt": "2026-12-02",
+    "reviewedAt": "2027-01-01",
     "partialFacts": "Confirmados en fuente oficial el 02/12/2026: IBAN español, intereses diarios con abono mensual, activación en la app y custodia en cuentas fiduciarias ómnibus (Citibank Europe, Crédit Agricole CIB, Deutsche Bank, HSBC Continental Europe, J.P. Morgan SE, Natixis, Société Générale y SEB), garantía hasta 100.000 € por cliente y entidad. Sin acreditar: el tipo base fuera de la promoción. Candidato a SIN si se acredita."
   },
   {
@@ -410,7 +409,6 @@ window.QF_CUENTAS_DATA = [
     "sourceUrl": "https://traderepublic.com/es-es/joint-account",
     "rankingEligible": false
   },
-
   {
     "tab": "sin",
     "rank": 2,
@@ -732,17 +730,17 @@ window.QF_CUENTAS_DATA = [
     "fgdClass": "fgd-es",
     "pro": "Hasta 1.000 € brutos de intereses el primer año con 20.000 €",
     "con": "Exige nómina/pensión/prestación ≥600 €, 6 movimientos de tarjeta y 6 recibos por semestre, además de banca digital",
-    "extra": "Nómina/pensión de al menos 600 €; 6 movimientos de tarjeta por semestre; recibos según condiciones. Nuevos, altas hasta 31/12/2026.",
-    "expiresOn": "2026-12-31",
+    "extra": "Nómina/pensión de al menos 600 €; 6 movimientos de tarjeta por semestre; recibos según condiciones. Nuevos clientes o antigüedad máxima de 6 meses. La web oficial no publica fecha de fin de la campaña (verificado el 01/01/2027).",
+    "expiresOn": null,
     "url": "https://www.ibercaja.es/particulares/cuentas-tarjetas/cuentas/cuenta-vamos/",
     "status": "pendiente",
-    "verifiedAt": "2026-11-07",
+    "verifiedAt": "2027-01-01",
     "pendingReason": "Recibos verificados: 6 por semestre. Persiste una contradicción de elegibilidad: la FAQ exige no haber sido titular en los últimos 6 meses; la letra legal admite nuevos clientes o antigüedad máxima de 6 meses.",
     "productId": "ibercaja-cuenta-n-mina-vamos",
     "id": "nomina-ibercaja-cuenta-n-mina-vamos",
     "sourceUrl": "https://www.ibercaja.es/particulares/cuentas-tarjetas/cuentas/cuenta-vamos/",
     "rankingEligible": false,
-    "reviewedAt": "2026-11-09",
+    "reviewedAt": "2027-01-01",
     "partialFacts": "5,10% TAE primer año y 2,02% segundo hasta 20.000 €. Ingreso ≥600 €, banca digital, 6 operaciones de tarjeta y 6 recibos por semestre. Primer ingreso dentro de los 2 meses naturales siguientes al mes de apertura. Campaña hasta 31/12/2026."
   },
   {
@@ -850,16 +848,16 @@ window.QF_CUENTAS_DATA = [
     "fgdClass": "fgd-es",
     "pro": "Incentivo directo en efectivo, compatible con la Cuenta Remunerada para nuevos clientes",
     "con": "Saldo mínimo 250 € y Bizum durante permanencia; penalización por incumplimiento. Fórmula de penalización no localizada; consultar antes de adherirse.",
-    "extra": "Primera domiciliación antes del 31/12/2026. Mantener saldo de 250 € y Bizum durante 36 meses; tramo de 300 € para jóvenes de hasta 30 años: 12 meses. Una pensión no cuenta como primera si ya hubo nómina domiciliada.",
-    "expiresOn": "2026-12-31",
+    "extra": "Primera domiciliación antes del 31/12/2027. Mantener saldo de 250 € y Bizum durante 36 meses; tramo de 300 € para jóvenes de hasta 30 años: 12 meses. Una pensión no cuenta como primera si ya hubo nómina domiciliada.",
+    "expiresOn": "2027-12-31",
     "url": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/trae-tu-nomina-1/pys?c=",
     "status": "confirmado",
-    "verifiedAt": "2026-11-09",
+    "verifiedAt": "2027-01-01",
     "productId": "kutxabank-n-mina-en-cuenta-de-ahorro",
     "id": "nomina-kutxabank-n-mina-en-cuenta-de-ahorro",
     "sourceUrl": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/trae-tu-nomina-1/pys?c=",
     "rankingEligible": true,
-    "reviewedAt": "2026-11-09"
+    "reviewedAt": "2027-01-01"
   },
   {
     "tab": "dep-con",
@@ -1028,7 +1026,7 @@ window.QF_CUENTAS_DATA = [
     "status": "confirmado",
     "verifiedAt": "2026-12-30",
     "tae": 3.03,
-    "tin": 3.0,
+    "tin": 3,
     "expiresOn": "2027-01-31",
     "productId": "pibank-dep-sito",
     "id": "dep-sin-pibank-dep-sito",
@@ -1071,15 +1069,16 @@ window.QF_CUENTAS_DATA = [
     "fgdClass": "fgd-es",
     "pro": "3,50% TAE/TIN a 12 meses haciendo pagos de al menos 50 €/mes en la Cuenta Online (recibos del hogar domiciliados, compras con tarjeta, móvil o Bizum)",
     "con": "Solo nuevos clientes online: excluye a quien haya sido cliente en los últimos 12 meses; la solicitud se formaliza el día 10 del mes siguiente",
-    "extra": "Campaña del 01/11 al 31/12/2026 (prorrogable). Cancelación total en cualquier momento: intereses al 3% TIN hasta la cancelación menos una deducción del 4% anual sobre el principal por el plazo restante, sin superar los intereses devengados. Verificado el 16/11/2026 en las condiciones oficiales de hazte-cliente.",
-    "expiresOn": "2026-12-31",
+    "extra": "Cancelación total en cualquier momento: intereses al 3% TIN hasta la cancelación menos una deducción del 4% anual sobre el principal por el plazo restante, sin superar los intereses devengados. La web oficial mantiene la oferta sin publicar fecha de fin (verificado el 01/01/2027).",
+    "expiresOn": null,
     "url": "https://www.laboralkutxa.com/es/hazte-cliente/",
     "status": "confirmado",
-    "verifiedAt": "2026-11-16",
+    "verifiedAt": "2027-01-01",
     "productId": "laboral-kutxa-dep-sito-bienvenida",
     "id": "dep-con-laboral-kutxa-dep-sito-bienvenida",
     "sourceUrl": "https://www.laboralkutxa.com/es/hazte-cliente/",
-    "rankingEligible": true
+    "rankingEligible": true,
+    "reviewedAt": "2027-01-01"
   },
   {
     "tab": "dep-con",
@@ -1490,25 +1489,25 @@ window.QF_CUENTAS_DATA = [
     "requirements": "300 € brutos con nómina ≥800 € netos/mes; 600 € brutos con nómina ≥2.500 €/mes, pensión ≥2.000 €/mes o nómina ≥1.800 €/mes para jóvenes de hasta 30 años inclusive; saldo mín. 250 € y Bizum asociado",
     "eligibility": "Primera domiciliación de nómina o pensión en Kutxabank",
     "permanence": "36 meses (12 meses para jóvenes de hasta 30 años inclusive en el tramo de 300 €)",
-    "validUntil": "Primera domiciliación antes del 31/12/2026",
+    "validUntil": "Primera domiciliación antes del 31/12/2027",
     "taxNote": "Importes brutos sujetos a la fiscalidad aplicable",
     "fgd": "España",
     "fgdClass": "fgd-es",
     "pro": "Compatible con la Cuenta Remunerada al 3,10% TAE para nuevos clientes",
     "con": "Saldo mínimo 250 € y Bizum durante permanencia; penalización por incumplimiento. Fórmula de penalización no localizada; consultar antes de adherirse.",
-    "expiresOn": "2026-12-31",
+    "expiresOn": "2027-12-31",
     "url": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/trae-tu-nomina-1/pys?c=",
     "referralType": "none",
     "referralAllowedPublic": false,
     "privacyChecked": true,
     "status": "confirmado",
-    "verifiedAt": "2026-11-09",
+    "verifiedAt": "2027-01-01",
     "productId": "kutxabank",
     "id": "kutxabank-600",
     "sourceUrl": "https://portal.kutxabank.es/cs/Satellite/kb/es/particulares/trae-tu-nomina-1/pys?c=",
     "rankingEligible": true,
-    "reviewedAt": "2026-11-09",
-    "extra": "Primera domiciliación antes del 31/12/2026. Mantener saldo de 250 € y Bizum durante 36 meses; tramo de 300 € para jóvenes de hasta 30 años: 12 meses. Una pensión no cuenta como primera si ya hubo nómina domiciliada."
+    "reviewedAt": "2027-01-01",
+    "extra": "Primera domiciliación antes del 31/12/2027. Mantener saldo de 250 € y Bizum durante 36 meses; tramo de 300 € para jóvenes de hasta 30 años: 12 meses. Una pensión no cuenta como primera si ya hubo nómina domiciliada."
   },
   {
     "tab": "promo",
@@ -1601,15 +1600,16 @@ window.QF_CUENTAS_DATA = [
     "referralType": "none",
     "referralAllowedPublic": false,
     "privacyChecked": true,
-    "status": "pendiente",
+    "status": "cerrada",
     "verifiedAt": "2026-11-07",
     "pendingReason": "Acumulabilidad con otras campañas no acreditada. Retirar o traspasar inversiones que generaron el 1% puede parar pagos futuros y obligar a devolver el cashback cobrado.",
     "productId": "openbank",
     "id": "openbank-nomina300f",
     "sourceUrl": "https://www.openbank.es/traer-tu-nomina-es-buena-inversion",
     "rankingEligible": false,
-    "reviewedAt": "2026-11-09",
-    "partialFacts": "Código NOMINA300F hasta 31/12/2026; cumplir ingresos ≥900 € e inversión ≥2.000 € hasta 31/01/2027. 300 € directos y 1% en fondos hasta 1.000 € durante 6 meses, como incentivos separados. Invertir implica riesgo de pérdida de capital."
+    "reviewedAt": "2027-01-01",
+    "partialFacts": "Código NOMINA300F hasta 31/12/2026; cumplir ingresos ≥900 € e inversión ≥2.000 € hasta 31/01/2027. 300 € directos y 1% en fondos hasta 1.000 € durante 6 meses, como incentivos separados. Invertir implica riesgo de pérdida de capital.",
+    "closedNote": "Código NOMINA300F con altas hasta el 31/12/2026. Las condiciones se podían cumplir hasta el 31/01/2027, pero ya no admite nuevas altas."
   },
   {
     "tab": "promo",
@@ -1912,7 +1912,7 @@ window.QF_CUENTAS_DATA = [
     "con": "Cancelar pierde el 75% de los intereses",
     "fgd": "España",
     "url": "https://cbnk.es/ingenieria/depositos/nuevo-deposito-325",
-    "status": "confirmado",
+    "status": "cerrada",
     "verifiedAt": "2026-12-01",
     "tin": 3.22,
     "logoDomain": "cbnk.es",
@@ -1926,7 +1926,8 @@ window.QF_CUENTAS_DATA = [
     "sourceUrl": "https://cbnk.es/ingenieria/depositos/nuevo-deposito-325",
     "rankingEligible": true,
     "fgdClass": "fgd-es",
-    "reviewedAt": "2026-12-01"
+    "reviewedAt": "2027-01-01",
+    "closedNote": "Oferta hasta agotar una emisión de 250 M€ o hasta el 31/12/2026. La web mantiene la ficha del producto sin publicar nuevas condiciones (verificado el 01/01/2027)."
   },
   {
     "tab": "dep-sin",
@@ -2002,7 +2003,7 @@ window.QF_CUENTAS_DATA = [
     "con": "Cancelación total al 0%; contratación hasta 13/11/2026",
     "fgd": "",
     "url": "https://www.arquia.com/particulares/depositos/deposito-respira",
-    "status": "confirmado",
+    "status": "cerrada",
     "verifiedAt": "2026-11-09",
     "logoDomain": "arquia.com",
     "logo": "/assets/logos/arquia.com.png",
@@ -2013,7 +2014,9 @@ window.QF_CUENTAS_DATA = [
     "productId": "arquia-dep-sito-respira",
     "id": "dep-con-arquia-dep-sito-respira",
     "sourceUrl": "https://www.arquia.com/particulares/depositos/deposito-respira",
-    "rankingEligible": true
+    "rankingEligible": true,
+    "closedNote": "Contratación hasta el 13/11/2026, solo para nuevos clientes de Arquia Banca.",
+    "reviewedAt": "2027-01-01"
   },
   {
     "tab": "dep-con",
@@ -2112,14 +2115,16 @@ window.QF_CUENTAS_DATA = [
     "referralType": "none",
     "referralAllowedPublic": false,
     "privacyChecked": true,
-    "status": "confirmado",
+    "status": "cerrada",
     "verifiedAt": "2026-12-02",
     "productId": "bbva",
     "id": "bbva-plan300",
     "sourceUrl": "https://www.bbva.es/content/dam/public-web/bbvaes/documents/productos/cuentas/promociones/bases-legales-promo-300-brutos.pdf",
     "rankingEligible": false,
     "metricValue": "300 €",
-    "metricSecondary": "Brutos · solo por invitación"
+    "metricSecondary": "Brutos · solo por invitación",
+    "closedNote": "Bases: firmar el boletín antes del 31/12/2026 (último día válido 30/12/2026). La promoción solo se podía solicitar por invitación de BBVA.",
+    "reviewedAt": "2027-01-01"
   },
   {
     "tab": "promo",
@@ -2411,7 +2416,7 @@ window.QF_CUENTAS_DATA = [
     "banco": "MyInvestor · Depósito 6 meses con cartera",
     "logoDomain": "myinvestor.es",
     "logo": "/assets/logos/myinvestor.es.png",
-    "tae": 3.0,
+    "tae": 3,
     "limite": "10.000 € – 100.000 €",
     "duracion": "6 meses · 3,00% TAE · exige cartera automatizada · intereses al vencimiento",
     "fgd": "España",
@@ -2429,7 +2434,7 @@ window.QF_CUENTAS_DATA = [
     "rankingEligible": true
   }
 ];
-window.QF_CUENTAS_UPDATED = "30/12/2026";
+window.QF_CUENTAS_UPDATED = "01/01/2027";
 window.QF_CUENTAS_TODAY=function(){return new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Madrid',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());};
 window.QF_CUENTAS_SELECT=function(tab,mode){
  var today=window.QF_CUENTAS_TODAY(),r=(window.QF_CUENTAS_DATA||[]).filter(function(c){return c.tab===tab&&(!c.startsOn||c.startsOn<=today)&&(!c.expiresOn||c.expiresOn>=today);}).sort(function(a,b){return (a.rank||99)-(b.rank||99);});
